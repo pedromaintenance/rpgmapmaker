@@ -6,3 +6,28 @@ if(process.argv[2]){
  const input=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));env.input=input;
  new vm.Script(`const userBank=parseBank(input);assert.equal(userBank.length,5);assert.equal(userBank.reduce((n,s)=>n+s.tiles.length,0),2400);assert.ok(userBank.every(s=>s.tiles.every(t=>t.tags.length>0)));assert.equal(JSON.stringify(bankPackage(userBank)),JSON.stringify(input));console.log('PASS: supplied bank: five atlases, 2400 tiles, stable IDs and metadata')`).runInContext(env);
 }
+
+new vm.Script(`
+const native={id:'rm-native',name:'Chipset test',source:'test.png',profile:'rm2003',columns:30,rows:16,tileWidth:16,tileHeight:16,margin:0,spacing:0,image:'data:image/png;base64,AA==',tiles:Array.from({length:480},(_,id)=>({id,name:'Tile '+id,tags:[],collision:false,animation:null}))};
+assert.ok(configureNative(native));assert.ok(!configureNative(native));assert.equal(native.tiles.filter(t=>t.autotile?.kind==='rm2003-d').length,12);assert.equal(native.tiles.filter(t=>t.autotile?.kind==='rm2003-water').length,3);assert.deepEqual(native.tiles[123].animation.frames,[123,153,183,213]);validate(fresh(4,4,'Native',[native]));
+const keys8=['n','e','s','w','ne','se','sw','nw'];const dShapes=new Set(),waterShapes=new Set();
+for(let mask=0;mask<256;mask++){let nb=Object.fromEntries(keys8.map((k,i)=>[k,!!(mask&(1<<i))]));let ds=quarterSources(native,240,nb),ws=nativeWaterQuarterSources(native,0,nb,0);dShapes.add(ds.map(t=>t.tile).join(','));waterShapes.add(ws.map(t=>t.tile).join(','));assert.ok(ds.every(t=>t.tile>=240&&t.tile<360&&t.tile%30<3));assert.ok(ws.every(t=>[0,30,60,90,120].includes(t.tile)))}
+assert.equal(dShapes.size,47);assert.equal(waterShapes.size,47);
+const nAll=Object.fromEntries(keys8.map(k=>[k,true])),nNone=Object.fromEntries(keys8.map(k=>[k,false]));
+assert.deepEqual(quarterSources(native,240,nAll).map(t=>t.tile),[301,301,301,301]);
+assert.deepEqual(quarterSources(native,240,nNone).map(t=>t.tile),[270,272,330,332]);
+assert.deepEqual(quarterSources(native,240,{...nAll,nw:false}).map(t=>t.tile),[242,301,301,301]);
+assert.deepEqual(nativeWaterQuarterSources(native,0,nAll,0).map(t=>t.tile),[120,120,120,120]);
+assert.deepEqual(nativeWaterQuarterSources(native,0,nAll,440).map(t=>t.tile),[122,122,122,122]);
+assert.deepEqual(nativeWaterQuarterSources(native,0,{...nAll,n:false},0).map(t=>t.tile),[60,60,120,120]);
+assert.deepEqual(nativeWaterQuarterSources(native,3,{...nAll,nw:false},0).map(t=>t.tile),[93,120,120,120]);
+assert.deepEqual(nativeWaterQuarterSources(native,0,nNone,0).map(t=>t.tile),[0,0,0,0]);
+assert.deepEqual(nativeWaterQuarterSources(native,120,nAll,0).map(t=>t.tile),[210,210,210,210]);
+assert.equal(nativeWaterQuarterSources(native,0,{...nAll,depth:{n:'deep',w:'deep'}},0)[0].tile,150);
+assert.equal(nativeWaterQuarterSources(native,120,{...nAll,depth:{n:'shallow',w:'shallow'}},0)[0].tile,180);
+const lookup=id=>id===native.id?native:null,refWater={set:native.id,tile:0};let testLayer=layer('water',4,4);testLayer.cells.fill(refWater);assert.ok(tileNeighbors(testLayer,0,refWater,4,4,lookup).nw);testLayer.cells[1]={set:native.id,tile:240};assert.equal(tileNeighbors(testLayer,0,refWater,4,4,lookup).e,false);testLayer.cells[1]={set:native.id,tile:120};assert.equal(tileNeighbors(testLayer,0,refWater,4,4,lookup).depth.e,'deep');testLayer.cells[1]={set:native.id,tile:123};assert.equal(tileNeighbors(testLayer,0,refWater,4,4,lookup).e,true);
+native.nativeAutotiles.parents={6:[240],246:[6]};assert.ok(isNativeChild(native,246,240));assert.ok(!isNativeChild(native,240,246));let grassRef={set:native.id,tile:240},snowRef={set:native.id,tile:6};testLayer.cells.fill(grassRef);testLayer.cells[1]=snowRef;assert.ok(tileNeighbors(testLayer,0,grassRef,4,4,lookup).e);assert.equal(tileNeighbors(testLayer,1,snowRef,4,4,lookup).w,false);
+let rawp=fresh(4,4,'Raw',[native]);rawp.layers[0].cells[0]=refWater;rawp.layers[0].cells[1]={...refWater,raw:true};assert.ok(!equal(rawp.layers[0].cells[0],rawp.layers[0].cells[1]));assert.deepEqual(normalizeLayout(compactLayout(rawp),rawp).layers[0].cells,rawp.layers[0].cells);
+let oldNative=clone(native);delete oldNative.nativeAutotiles;delete oldNative.tiles[240].autotile;oldNative.tiles[240].tags=['custom'];oldNative.tiles[240].collision=true;configureNative(oldNative);assert.ok(oldNative.tiles[240].tags.includes('custom'));assert.ok(oldNative.tiles[240].collision);assert.ok(oldNative.tiles[240].autotile);let badNative=clone(native);badNative.tiles[0].autotile.waterType='deep';assert.throws(()=>validate(fresh(4,4,'invalid',[badNative])),/Autotile/);
+console.log('PASS: native RM2003 — 47 land variants, 47 coast variants, water depth, frame timing, C animation, parent continuity, raw refs and metadata')
+`).runInContext(env);
