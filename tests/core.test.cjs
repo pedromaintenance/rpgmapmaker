@@ -46,12 +46,40 @@ new vm.Script(`
   beginEventDrag({x:3,y:1},1);finishEventDrag({x:2,y:2},1);assert.equal(source.x,3);assert.equal(snapshots,1);assert.ok(lastMessage.includes('já possui'));
   beginEventDrag({x:3,y:1},1);finishEventDrag({x:9,y:1},1);assert.equal(source.x,3);assert.equal(snapshots,1);
   beginEventDrag({x:3,y:1},1);updateEventDrag({x:4,y:4},1);finishEventDrag({x:4,y:4},1,true);assert.equal(source.x,3);assert.equal(snapshots,1);
-  beginEventDrag({x:3,y:1},1);assert.equal(finishEventDrag({x:4,y:4},2),false);finishEventDrag({x:3,y:1},1);assert.equal(dialogCalls,1);assert.equal(snapshots,1);
+  beginEventDrag({x:3,y:1},1);assert.equal(finishEventDrag({x:4,y:4},2),false);finishEventDrag({x:3,y:1},1);assert.equal(dialogCalls,0);assert.equal(eventSelection.id,source.id);openSelectedEvent();assert.equal(dialogCalls,1);assert.equal(snapshots,1);
   beginEventDrag({x:5,y:5},1);finishEventDrag({x:6,y:6},1);assert.equal(dialogCalls,1);
   const triggers=['action','step','touch'];for(const t of triggers){source.trigger=t;validate(project);const layout=compactLayout(project),round=normalizeLayout(layout,project);assert.equal(round.events[0].trigger,t);assert.equal(prepareImport(exportData(false),project).events[0].trigger,t);}
   delete source.trigger;assert.equal(compactLayout(project).events[0].trigger,'action');assert.equal(exportData(false).events[0].trigger,'action');assert.equal(source.trigger,undefined);
   source.trigger='invalid';assert.throws(()=>validate(project),/ativação/);assert.throws(()=>normalizeLayout(compactLayout(project),project),/ativação/);
- }finally{project=prevProject;draw=prevDraw;renderEvents=prevRender;message=prevMessage;eventDialog=prevDialog;snapshot=prevSnapshot;eventDrag=null;}
+ }finally{project=prevProject;draw=prevDraw;renderEvents=prevRender;message=prevMessage;eventDialog=prevDialog;snapshot=prevSnapshot;eventDrag=null;eventSelection=null;eventClipboard=null;lastEventClick=null;}
  console.log('PASS: event drag, occupied cells, outside, cancel, click, stable ID/data and trigger round-trip');
+}
+`).runInContext(env);
+
+new vm.Script(`
+{
+ const prevProject=project,prevTool=tool,prevDraw=draw,prevRender=renderEvents,prevMessage=message,prevDialog=eventDialog,prevSnapshot=snapshot,prevStatus=renderEventStatus;
+ let snapshots=0,opened=[],msg='';draw=()=>{};renderEvents=()=>{};renderEventStatus=()=>{};message=x=>msg=x;eventDialog=(x,y,id)=>opened.push({x,y,id});snapshot=()=>snapshots++;
+ try{
+  project=fresh(8,8);tool='event';eventSelection=null;eventClipboard=null;lastEventClick=null;
+  const source={id:'source',x:1,y:1,name:'Portão',type:'teleporte',trigger:'touch',data:{target:'map2',deep:{v:42}}};project.events=[source];
+  eventClick({x:1,y:1},null,100);assert.equal(opened.length,0);assert.equal(selectedEvent().id,'source');
+  eventClick({x:1,y:1},null,200);assert.equal(opened.length,1);assert.equal(opened[0].id,'source');
+  eventClick({x:2,y:2},null,800);assert.equal(opened.length,1);assert.equal(selectedEvent(),null);
+  eventClick({x:2,y:2},null,900);assert.equal(opened.length,2);assert.equal(opened[1].id,null);
+  eventClick({x:1,y:1},null,1600);eventClick({x:2,y:2},null,1700);assert.equal(opened.length,2);
+  eventClick({x:1,y:1},null,2200);assert.ok(copySelectedEvent());assert.equal(snapshots,0);
+  source.data.deep.v=99;assert.equal(eventClipboard.data.deep.v,42);
+  selectEventTile({x:1,y:1});assert.equal(pasteSelectedEvent(),false);assert.equal(project.events.length,1);assert.equal(snapshots,0);assert.ok(msg.includes('Não foi substituído'));
+  selectEventTile({x:3,y:3});assert.ok(pasteSelectedEvent());assert.equal(snapshots,1);const c=selectedEvent();assert.notEqual(c.id,source.id);assert.equal(c.trigger,'touch');assert.equal(c.data.deep.v,42);assert.equal(c.x,3);assert.equal(c.y,3);assert.equal(c.name,source.name);assert.equal(c.type,source.type);
+  c.data.deep.v=5;selectEventTile({x:4,y:4});assert.ok(pasteSelectedEvent());assert.notEqual(selectedEvent().id,c.id);assert.equal(selectedEvent().data.deep.v,42);assert.equal(snapshots,2);
+  validate(project);assert.equal(normalizeLayout(compactLayout(project),project).events.length,3);
+  let prevented=false;const key=(k,target=canvas)=>({key:k,target,ctrlKey:k!=='Enter',metaKey:false,altKey:false,repeat:false,preventDefault(){prevented=true}});
+  editorKeydown(key('Enter'));assert.ok(prevented);assert.equal(opened.at(-1).id,selectedEvent().id);
+  prevented=false;editorKeydown(key('c',{closest(){return true}}));assert.equal(prevented,false);
+  selectEventTile({x:1,y:1});editorKeydown(key('c'));selectEventTile({x:5,y:5});editorKeydown(key('v'));assert.equal(project.events.length,4);assert.equal(selectedEvent().data.deep.v,99);
+  project=fresh(8,8);eventSelection=null;selectEventTile({x:0,y:0});assert.ok(pasteSelectedEvent());assert.equal(project.events[0].name,'Portão');assert.equal(project.events[0].x,0);
+ }finally{project=prevProject;tool=prevTool;draw=prevDraw;renderEvents=prevRender;renderEventStatus=prevStatus;message=prevMessage;eventDialog=prevDialog;snapshot=prevSnapshot;eventSelection=null;eventClipboard=null;lastEventClick=null}
+ console.log('PASS: one-click selection, double-click, Enter, keyboard copy/paste, deep copy, unique IDs, repeated/cross-map paste, occupied protection and editor inputs');
 }
 `).runInContext(env);
