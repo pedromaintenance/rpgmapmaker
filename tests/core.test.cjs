@@ -83,3 +83,21 @@ new vm.Script(`
  console.log('PASS: one-click selection, double-click, Enter, keyboard copy/paste, deep copy, unique IDs, repeated/cross-map paste, occupied protection and editor inputs');
 }
 `).runInContext(env);
+
+new vm.Script(`
+{
+ const prior=project,previous=charsetItems;
+ try{
+ const s={id:'charset-test',name:'Folha',source:'test.png',profile:'rm2003',image:'data:image/png;base64,AA==',characters:Array.from({length:8},(_,slot)=>({slot,name:'NPC '+slot,tags:['humano']}))};charsetItems=[s];
+ for(let slot=0;slot<8;slot++)for(const d of DIRECTIONS)for(let frame=0;frame<3;frame++){const f=charsetFrame(slot,d,frame);assert.equal(f.x,slot%4*72+frame*24);assert.equal(f.y,Math.floor(slot/4)*128+DIRECTIONS.indexOf(d)*32);assert.ok(f.x+f.w<=288&&f.y+f.h<=256)}
+ assert.throws(()=>charsetFrame(8));assert.deepEqual(parseCharsetBank(charsetBank([s])),[s]);assert.throws(()=>charsetBank([s,s]));
+ project=fresh(8,8);const graphic={charset:s.id,slot:7,direction:'down',frame:1,animateIdle:true,frameMs:150},movement={type:'route',stepMs:600,radius:3,route:['right','down'],loop:false,through:false};
+ const e={id:'npc',x:2,y:2,name:'NPC',type:'NPC',trigger:'touch',data:{test:1},graphic,movement};project.events=[e];validate(project);
+ const state={x:2,y:2,direction:'down',index:0,last:0,moved:false};let n=advancePreview(project,e,state,600,new Set());assert.equal(n.x,3);assert.equal(n.direction,'right');n=advancePreview(project,e,n,1200,new Set());assert.equal(n.y,3);assert.equal(n.done,true);assert.equal(e.x,2);assert.equal(e.y,2);
+ assert.equal(advancePreview(project,e,state,600,new Set(['3,2'])).x,2);project.layers[0].cells[2*8+3]={set:'demo',tile:4};assert.equal(advancePreview(project,e,state,600,new Set()).x,2);
+ assert.equal(advancePreview(project,{...e,movement:{...movement,through:true}},state,600,new Set()).x,3);
+ const full=exportData(false);assert.equal(full.charsets[0].image,undefined);assert.equal(exportData(true).charsets[0].image,s.image);assert.deepEqual(normalizeLayout(compactLayout(project),project).events[0],e);assert.deepEqual(prepareImport(full,project).events[0],e);assert.equal(externalContext(project).charsets[0].image,undefined);assert.throws(()=>validate({...project,events:[{...e,graphic:{...graphic,slot:8}}]}),/Gráfico/);assert.throws(()=>validate({...project,events:[{...e,movement:{...movement,route:[]}}]}),/Movimento/);
+ }finally{project=prior;charsetItems=previous;resetPreview()}
+ console.log('PASS: 96 charset frame coordinates, bank, movement route, collision, immutable anchors, exports and validation');
+}
+`).runInContext(env);
