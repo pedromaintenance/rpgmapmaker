@@ -31,3 +31,27 @@ let rawp=fresh(4,4,'Raw',[native]);rawp.layers[0].cells[0]=refWater;rawp.layers[
 let oldNative=clone(native);delete oldNative.nativeAutotiles;delete oldNative.tiles[240].autotile;oldNative.tiles[240].tags=['custom'];oldNative.tiles[240].collision=true;configureNative(oldNative);assert.ok(oldNative.tiles[240].tags.includes('custom'));assert.ok(oldNative.tiles[240].collision);assert.ok(oldNative.tiles[240].autotile);let badNative=clone(native);badNative.tiles[0].autotile.waterType='deep';assert.throws(()=>validate(fresh(4,4,'invalid',[badNative])),/Autotile/);
 console.log('PASS: native RM2003 — 47 land variants, 47 coast variants, water depth, frame timing, C animation, parent continuity, raw refs and metadata')
 `).runInContext(env);
+
+new vm.Script(`
+{
+ const prevProject=project,prevDraw=draw,prevRender=renderEvents,prevMessage=message,prevDialog=eventDialog,prevSnapshot=snapshot;
+ let snapshots=0,dialogCalls=0,lastMessage='';draw=()=>{};renderEvents=()=>{};message=x=>lastMessage=x;eventDialog=()=>dialogCalls++;snapshot=()=>snapshots++;canvas.style={};
+ try{
+  const source={id:'npc-1',x:1,y:1,name:'Bibliotecária',type:'NPC',data:{action:'masters',nested:{id:'x'}}};
+  const other={id:'gate',x:2,y:2,name:'Portão',type:'teleporte',trigger:'step',data:{target:'map2'}};
+  project=fresh(8,8);project.events=[source,other];validate(project);
+  assert.equal(eventTrigger(source),'action');
+  beginEventDrag({x:1,y:1},1);updateEventDrag({x:3,y:1},1);assert.equal(source.x,1);assert.equal(snapshots,0);
+  assert.equal(finishEventDrag({x:3,y:1},1),true);assert.equal(source.x,3);assert.equal(source.id,'npc-1');assert.equal(source.data.nested.id,'x');assert.equal(snapshots,1);assert.equal(dialogCalls,0);
+  beginEventDrag({x:3,y:1},1);finishEventDrag({x:2,y:2},1);assert.equal(source.x,3);assert.equal(snapshots,1);assert.ok(lastMessage.includes('já possui'));
+  beginEventDrag({x:3,y:1},1);finishEventDrag({x:9,y:1},1);assert.equal(source.x,3);assert.equal(snapshots,1);
+  beginEventDrag({x:3,y:1},1);updateEventDrag({x:4,y:4},1);finishEventDrag({x:4,y:4},1,true);assert.equal(source.x,3);assert.equal(snapshots,1);
+  beginEventDrag({x:3,y:1},1);assert.equal(finishEventDrag({x:4,y:4},2),false);finishEventDrag({x:3,y:1},1);assert.equal(dialogCalls,1);assert.equal(snapshots,1);
+  beginEventDrag({x:5,y:5},1);finishEventDrag({x:6,y:6},1);assert.equal(dialogCalls,1);
+  const triggers=['action','step','touch'];for(const t of triggers){source.trigger=t;validate(project);const layout=compactLayout(project),round=normalizeLayout(layout,project);assert.equal(round.events[0].trigger,t);assert.equal(prepareImport(exportData(false),project).events[0].trigger,t);}
+  delete source.trigger;assert.equal(compactLayout(project).events[0].trigger,'action');assert.equal(exportData(false).events[0].trigger,'action');assert.equal(source.trigger,undefined);
+  source.trigger='invalid';assert.throws(()=>validate(project),/ativação/);assert.throws(()=>normalizeLayout(compactLayout(project),project),/ativação/);
+ }finally{project=prevProject;draw=prevDraw;renderEvents=prevRender;message=prevMessage;eventDialog=prevDialog;snapshot=prevSnapshot;eventDrag=null;}
+ console.log('PASS: event drag, occupied cells, outside, cancel, click, stable ID/data and trigger round-trip');
+}
+`).runInContext(env);
