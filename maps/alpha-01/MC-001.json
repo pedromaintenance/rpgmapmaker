@@ -1,0 +1,620 @@
+{
+  "format": "rpg-map-maker-layout",
+  "version": 1,
+  "name": "A Cripta",
+  "width": 40,
+  "height": 30,
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "legend": {
+    "i400": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 400,
+      "raw": true
+    },
+    "d157": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 157,
+      "raw": true
+    },
+    "d138": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 138,
+      "raw": true
+    },
+    "d139": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 139,
+      "raw": true
+    },
+    "d140": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 140,
+      "raw": true
+    },
+    "d168": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 168,
+      "raw": true
+    },
+    "d169": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 169,
+      "raw": true
+    },
+    "d170": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 170,
+      "raw": true
+    },
+    "d228": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 228,
+      "raw": true
+    },
+    "d229": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 229,
+      "raw": true
+    },
+    "d230": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 230,
+      "raw": true
+    },
+    "d21": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 21,
+      "raw": true
+    },
+    "d22": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 22,
+      "raw": true
+    },
+    "d51": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 51,
+      "raw": true
+    },
+    "d52": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 52,
+      "raw": true
+    },
+    "i18": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 18,
+      "raw": true
+    },
+    "i19": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 19,
+      "raw": true
+    },
+    "i20": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 20,
+      "raw": true
+    },
+    "d447": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 447,
+      "raw": true
+    },
+    "d448": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 448,
+      "raw": true
+    },
+    "d449": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 449,
+      "raw": true
+    },
+    "d145": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 145,
+      "raw": true
+    },
+    "i48": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 48,
+      "raw": true
+    },
+    "i49": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 49,
+      "raw": true
+    },
+    "i50": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 50,
+      "raw": true
+    },
+    "d264": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 264,
+      "raw": true
+    },
+    "d477": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 477,
+      "raw": true
+    },
+    "d478": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 478,
+      "raw": true
+    },
+    "d479": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 479,
+      "raw": true
+    },
+    "d175": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 175,
+      "raw": true
+    },
+    "i78": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 78,
+      "raw": true
+    },
+    "i79": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 79,
+      "raw": true
+    },
+    "i80": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 80,
+      "raw": true
+    },
+    "d444": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 444,
+      "raw": true
+    },
+    "d445": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 445,
+      "raw": true
+    },
+    "i325": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 325,
+      "raw": true
+    },
+    "i326": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 326,
+      "raw": true
+    },
+    "i327": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 327,
+      "raw": true
+    },
+    "d474": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 474,
+      "raw": true
+    },
+    "d475": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 475,
+      "raw": true
+    },
+    "i266": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 266,
+      "raw": true
+    },
+    "i324": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 324,
+      "raw": true
+    },
+    "i147": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 147,
+      "raw": true
+    },
+    "i148": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 148,
+      "raw": true
+    },
+    "i260": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 260,
+      "raw": true
+    },
+    "i261": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 261,
+      "raw": true
+    },
+    "i262": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 262,
+      "raw": true
+    },
+    "d293": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 293,
+      "raw": true
+    },
+    "i354": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 354,
+      "raw": true
+    },
+    "i177": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 177,
+      "raw": true
+    },
+    "i178": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 178,
+      "raw": true
+    },
+    "d323": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 323,
+      "raw": true
+    },
+    "i381": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 381,
+      "raw": true
+    },
+    "i382": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 382,
+      "raw": true
+    },
+    "i383": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 383,
+      "raw": true
+    },
+    "i411": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 411,
+      "raw": true
+    },
+    "i412": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 412,
+      "raw": true
+    },
+    "i413": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 413,
+      "raw": true
+    },
+    "i441": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 441,
+      "raw": true
+    },
+    "i442": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 442,
+      "raw": true
+    },
+    "i443": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 443,
+      "raw": true
+    },
+    "i205": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 205,
+      "raw": true
+    },
+    "d417": {
+      "set": "596abd02-dd67-4517-829a-b97c0993e13f",
+      "tile": 417,
+      "raw": true
+    },
+    "i28": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 28,
+      "raw": true
+    },
+    "i29": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 29,
+      "raw": true
+    },
+    "i328": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 328,
+      "raw": true
+    },
+    "i145": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 145,
+      "raw": true
+    },
+    "i386": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 386,
+      "raw": true
+    }
+  },
+  "layers": [
+    {
+      "id": "MC-001:piso",
+      "name": "Piso",
+      "rows": [
+        "i400*40",
+        "i400*40",
+        "i400 d157*14 i400*2 d138 d139*4 d140 i400*2 d157*14 i400",
+        "i400 d157*14 i400*2 d168 d169*4 d170 i400*2 d157*14 i400",
+        "i400 d157*14 i400*2 d168 d169*4 d170 i400*2 d157*14 i400",
+        "i400 d157*14 i400*2 d168 d169*4 d170 i400*2 d157*14 i400",
+        "i400 d157*14 i400*2 d168 d169*4 d170 i400*2 d157*14 i400",
+        "i400 d157*14 i400*2 d168 d169*4 d170 i400*2 d157*14 i400",
+        "i400 d157*14 i400*2 d228 d229*4 d230 i400*2 d157*14 i400",
+        "i400*40",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400*40",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400 d157*14 i400*10 d157*14 i400",
+        "i400*40"
+      ]
+    },
+    {
+      "id": "MC-001:arquitetura",
+      "name": "Arquitetura",
+      "rows": [
+        "d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22",
+        "d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52 d51 d52",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 .*38 d51",
+        "d21 .*38 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d51 .*8 d51 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21 .*38 d21",
+        "d51 .*38 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21*2 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 .*8 d21*2 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 .*38 d51",
+        "d21 .*38 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 .*14 d51 .*8 d51 .*14 d51",
+        "d21 .*14 d21 .*8 d21 .*14 d21",
+        "d51 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 .*2 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d21 d22 d51"
+      ]
+    },
+    {
+      "id": "MC-001:objetos",
+      "name": "Objetos",
+      "rows": [
+        ".*40",
+        ".*40",
+        ".*2 i18 i19 i20 . i18 i19 i20 . i18 i19 i20 .*5 d447 d448 d449 .*5 d145 .*3 d145 .*3 d145 .*5",
+        ".*2 i48 i49 i50 . i48 i49 i50 . i48 i49 i50 .*3 d264 . d477 d478 d479 .*2 d264 .*2 d175 .*3 d175 .*3 d175 .*5",
+        ".*2 i78 i79 i80 . i78 i79 i80 . i78 i79 i80 .*27",
+        ".*26 d444 d445 .*2 d444 d445 .*2 d444 d445 .*4",
+        ".*5 i325 i326 i327 .*18 d474 d475 .*2 d474 d475 .*2 d474 d475 .*4",
+        ".*6 i266 .*33",
+        ".*40",
+        ".*40",
+        ".*2 i324 .*2 i324 .*2 i324 .*2 i324 .*4 d264 .*6 d264 .*2 i147 i148 . i260 i261 i262 .*3 d293 .*4",
+        ".*2 i354 .*2 i354 .*2 i354 .*2 i354 .*14 i177 i178 .*7 d323 .*4",
+        ".*18 i381 i382 i383 .*19",
+        ".*18 i411 i412 i413 .*19",
+        ".*18 i441 i442 i443 .*19",
+        ".*2 i325 i326 i327 .*6 i147 i148 .*16 i325 i326 i327 .*4 i205 .*3",
+        ".*11 i177 i178 .*27",
+        ".*40",
+        ".*40",
+        ".*2 i147 i148 .*2 i147 i148 .*2 i147 i148 .*4 d264 .*6 d264 .*2 i18 i19 i20 .*2 i18 i19 i20 .*6",
+        ".*2 i177 i178 .*2 i177 i178 .*2 i177 i178 .*14 i48 i49 i50 .*2 i48 i49 i50 .*6",
+        ".*26 i78 i79 i80 .*2 i78 i79 i80 .*6",
+        ".*40",
+        ".*36 d417*2 .*2",
+        ".*36 d417*2 .*2",
+        ".*2 d417*2 .*2 i205 i28 i29 .*2 d417*2 .*15 i325 i326 i327 i328 .*8",
+        ".*2 d417 .*37",
+        ".*16 d264 .*6 d264 .*16",
+        ".*40",
+        ".*40"
+      ]
+    },
+    {
+      "id": "MC-001:cobertura",
+      "name": "Cobertura",
+      "rows": [
+        ".*40",
+        ".*2 d264 .*10 d264 .*12 d264 .*10 d264 .*2",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*29 i145 i386 .*9",
+        ".*40",
+        ".*40",
+        ".*40",
+        ".*40"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "MC-001:spawn",
+      "name": "Entrada da Cripta",
+      "x": 19,
+      "y": 28,
+      "type": "interação",
+      "data": {
+        "action": "spawn",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:portal",
+      "name": "Portão para o mundo",
+      "x": 20,
+      "y": 29,
+      "type": "interação",
+      "data": {
+        "action": "world",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:throne",
+      "name": "Trono do necromante",
+      "x": 19,
+      "y": 5,
+      "type": "interação",
+      "data": {
+        "action": "domains",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:ritual",
+      "name": "Altar ritual",
+      "x": 19,
+      "y": 16,
+      "type": "interação",
+      "data": {
+        "action": "raise",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:archives",
+      "name": "Arquivo de Grimórios",
+      "x": 9,
+      "y": 5,
+      "type": "interação",
+      "data": {
+        "action": "grimoires",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:servants",
+      "name": "Cripta de Servos",
+      "x": 32,
+      "y": 7,
+      "type": "interação",
+      "data": {
+        "action": "servants",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:healing",
+      "name": "Enfermaria",
+      "x": 7,
+      "y": 13,
+      "type": "interação",
+      "data": {
+        "action": "collective_healing",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:forge",
+      "name": "Forja de Vértebras",
+      "x": 32,
+      "y": 13,
+      "type": "interação",
+      "data": {
+        "action": "arsenal",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:treasury",
+      "name": "Tesouro e depósito",
+      "x": 7,
+      "y": 23,
+      "type": "interação",
+      "data": {
+        "action": "treasury",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:missions",
+      "name": "Expedições",
+      "x": 29,
+      "y": 23,
+      "type": "interação",
+      "data": {
+        "action": "missions",
+        "app": "mestre-da-carcaca"
+      }
+    },
+    {
+      "id": "MC-001:logistics",
+      "name": "Logística",
+      "x": 33,
+      "y": 26,
+      "type": "interação",
+      "data": {
+        "action": "logistics",
+        "app": "mestre-da-carcaca"
+      }
+    }
+  ]
+}
