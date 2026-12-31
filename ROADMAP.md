@@ -6,7 +6,6 @@
 - [x] Presets de recorte bruto de 16/32/48 px
 - [x] Catálogo semântico, colisão e animação por quadros
 - [x] Eventos declarativos
-- [x] Gerador local por regras, tags e semente
 - [x] Exportação/importação RMM JSON v1 e armazenamento local
 
 ## v0.2 — Estúdio de tilesets
@@ -18,6 +17,13 @@
 - [ ] Classificação automática de blocos do chipset 2000/2003, água A/B e animações C; validar com atlas licenciado
 - [x] Importação e exportação de catálogo sem imagens
 - [ ] Biblioteca persistente de atlas reutilizável entre projetos
+
+## v0.2.1 — Fluxo externo
+- [x] Remover gerador interno e interface de prompt
+- [x] Exportação do catálogo completo e contrato de layout para ferramentas externas
+- [x] Importação por arquivo ou texto de layout compacto, sem redefinir tilesets locais
+- [x] Validação de referências, dimensões, eventos e linhas comprimidas
+- [x] Exportação de layout independente das imagens e compatibilidade com JSON RMM v1
 
 ## v0.3 — Editor avançado
 - [x] Carimbos/multi-tiles e seleção de atlas
@@ -32,9 +38,10 @@
 - [ ] Runtime de referência JS para jogos da Carcaça
 - [ ] Exportação de mapas separados, manifesto de assets e referências relativas
 
-## v0.5 — Geração semântica
-- [ ] Planejador estrutural independente de arte: terreno, cômodos, caminhos e pontos de interesse
-- [ ] Mapeamento por tags e regras de adjacência; consistência de estilo
+## v0.5 — Validação e revisão de mapas externos
 - [ ] Validação de conectividade, entradas/saídas, colisões, rotas e acessibilidade
-- [ ] Contrato de entrada/saída para geração assistida por IA, sem exigir upload de assets
-- [ ] Modo de revisão e edição local de mapas gerados
+- [ ] Relatórios de consistência de tags e estilos; não gerar nem alterar automaticamente o mapa
+- [x] Contrato de entrada/saída para ferramentas externas sem exigir upload de imagens
+- [ ] Ferramentas de revisão de mapas importados e correção manual
+
+**Diretriz de produto:** a criação automática de mapas ocorre fora da ferramenta. O editor somente importa, interpreta, valida, permite edição manual e exporta.
