@@ -16,7 +16,7 @@
 - [x] Adaptador manual D para grupos 3×4 (composição de quadrantes, bordas e cantos)
 - [ ] Classificação automática de blocos do chipset 2000/2003, água A/B e animações C; validar com atlas licenciado
 - [x] Importação e exportação de catálogo sem imagens
-- [ ] Biblioteca persistente de atlas reutilizável entre projetos
+- [x] Biblioteca persistente de atlas reutilizável entre projetos
 
 ## v0.2.1 — Fluxo externo
 - [x] Remover gerador interno e interface de prompt
@@ -24,6 +24,13 @@
 - [x] Importação por arquivo ou texto de layout compacto, sem redefinir tilesets locais
 - [x] Validação de referências, dimensões, eventos e linhas comprimidas
 - [x] Exportação de layout independente das imagens e compatibilidade com JSON RMM v1
+
+## v0.2.2 — Biblioteca local
+- [x] Pacotes de tilesets completos com imagem, tags, animações e autotiles
+- [x] Importação de vários pacotes; validação da imagem e metadados
+- [x] Biblioteca IndexedDB independente do mapa, busca, carregamento e exportação
+- [x] Proteção de ID/grade ao reutilizar pacotes
+- [ ] Resolver atlas ausentes de um layout diretamente a partir da biblioteca mediante confirmação
 
 ## v0.3 — Editor avançado
 - [x] Carimbos/multi-tiles e seleção de atlas
