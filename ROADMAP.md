@@ -30,7 +30,17 @@
 - [x] Importação de vários pacotes; validação da imagem e metadados
 - [x] Biblioteca IndexedDB independente do mapa, busca, carregamento e exportação
 - [x] Proteção de ID/grade ao reutilizar pacotes
-- [ ] Resolver atlas ausentes de um layout diretamente a partir da biblioteca mediante confirmação
+- [x] Resolver atlas ausentes de um layout diretamente a partir da biblioteca mediante confirmação
+
+## v0.3.0 — Banco de Tilesets
+- [x] Importação/exportação do banco em JSON completo
+- [x] Persistência automática de importações e edições de metadados
+- [x] Reutilização de imagem já catalogada e seleção direta do banco
+- [x] Catálogo integral sem imagens para geração de mapas externa
+- [x] Resolução de IDs do banco na importação de layouts
+- [x] Solicitar armazenamento persistente ao navegador e manter backup exportável
+- [ ] Navegação por coleções, tags hierárquicas e auditoria semântica
+- [ ] Adaptador específico para blocos do chipset 2000/2003 e prévias de peças compostas
 
 ## v0.3 — Editor avançado
 - [x] Carimbos/multi-tiles e seleção de atlas
