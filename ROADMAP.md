@@ -80,3 +80,8 @@
 - [x] Ativações independentes do tipo: botão ao lado, pisar e contato
 - [x] JSON completo/compacto com compatibilidade retroativa e testes
 - [ ] Runtime consumidor: interação, movimento, colisões, transferências e execução de eventos
+
+## v0.3.3 — Duplicação de eventos
+- [x] Seleção explícita de tile/evento; Enter ou duplo clique cria/edita
+- [x] Copiar/colar com atalhos e botões; IDs independentes, dados preservados
+- [x] Colagens repetidas na sessão, proteção contra substituição e histórico de edição
