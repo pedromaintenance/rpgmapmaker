@@ -1,0 +1,410 @@
+{
+  "format": "rpg-map-maker-layout",
+  "version": 1,
+  "name": "Sala Comunal",
+  "width": 24,
+  "height": 18,
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "legend": {
+    "i157": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 157,
+      "raw": true
+    },
+    "i375": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 375,
+      "raw": true
+    },
+    "i376": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 376,
+      "raw": true
+    },
+    "i377": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 377,
+      "raw": true
+    },
+    "i405": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 405,
+      "raw": true
+    },
+    "i406": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 406,
+      "raw": true
+    },
+    "i407": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 407,
+      "raw": true
+    },
+    "i465": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 465,
+      "raw": true
+    },
+    "i466": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 466,
+      "raw": true
+    },
+    "i467": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 467,
+      "raw": true
+    },
+    "i14": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 14,
+      "raw": true
+    },
+    "i15": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 15,
+      "raw": true
+    },
+    "i44": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 44,
+      "raw": true
+    },
+    "i45": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 45,
+      "raw": true
+    },
+    "i18": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 18,
+      "raw": true
+    },
+    "i19": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 19,
+      "raw": true
+    },
+    "i20": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 20,
+      "raw": true
+    },
+    "i147": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 147,
+      "raw": true
+    },
+    "i148": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 148,
+      "raw": true
+    },
+    "i48": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 48,
+      "raw": true
+    },
+    "i49": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 49,
+      "raw": true
+    },
+    "i50": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 50,
+      "raw": true
+    },
+    "i325": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 325,
+      "raw": true
+    },
+    "i326": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 326,
+      "raw": true
+    },
+    "i327": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 327,
+      "raw": true
+    },
+    "i177": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 177,
+      "raw": true
+    },
+    "i178": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 178,
+      "raw": true
+    },
+    "i259": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 259,
+      "raw": true
+    },
+    "i78": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 78,
+      "raw": true
+    },
+    "i79": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 79,
+      "raw": true
+    },
+    "i80": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 80,
+      "raw": true
+    },
+    "i266": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 266,
+      "raw": true
+    },
+    "i269": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 269,
+      "raw": true
+    },
+    "i299": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 299,
+      "raw": true
+    },
+    "i328": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 328,
+      "raw": true
+    },
+    "i296": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 296,
+      "raw": true
+    },
+    "i28": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 28,
+      "raw": true
+    },
+    "i24": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 24,
+      "raw": true
+    },
+    "i145": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 145,
+      "raw": true
+    },
+    "i237": {
+      "set": "fc911fd6-0a17-4cab-ad2c-bd64491d1d46",
+      "tile": 237,
+      "raw": true
+    }
+  },
+  "layers": [
+    {
+      "id": "AU-001:piso",
+      "name": "Piso",
+      "rows": [
+        "i157*24",
+        "i157*24",
+        "i157*24",
+        "i157*24",
+        "i157*24",
+        "i157*24",
+        "i157*8 i375 i376*6 i377 i157*8",
+        "i157*8 i405 i406*6 i407 i157*8",
+        "i157*8 i405 i406*6 i407 i157*8",
+        "i157*8 i405 i406*6 i407 i157*8",
+        "i157*8 i405 i406*6 i407 i157*8",
+        "i157*8 i405 i406*6 i407 i157*8",
+        "i157*8 i405 i406*6 i407 i157*8",
+        "i157*8 i465 i466*6 i467 i157*8",
+        "i157*24",
+        "i157*24",
+        "i157*24",
+        "i157*24"
+      ]
+    },
+    {
+      "id": "AU-001:arquitetura",
+      "name": "Arquitetura",
+      "rows": [
+        "i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15",
+        "i44 i45 i44 i45 i44 i45 i44 i45 i44 i45 i44 i45 i44 i45 i44 i45 i44 i45 i44 i45 i44 i45 i44 i45",
+        "i14 .*22 i14",
+        "i44 .*22 i44",
+        "i14 .*22 i14",
+        "i44 .*22 i44",
+        "i14 .*22 i14",
+        "i44 .*22 i44",
+        "i14 .*22 i14",
+        "i44 .*22 i44",
+        "i14 .*22 i14",
+        "i44 .*22 i44",
+        "i14 .*22 i14",
+        "i44 .*22 i44",
+        "i14 .*22 i14",
+        "i44 .*22 i44",
+        "i14 .*22 i14",
+        "i44 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 .*2 i14 i15 i14 i15 i14 i15 i14 i15 i14 i15 i44"
+      ]
+    },
+    {
+      "id": "AU-001:objetos",
+      "name": "Objetos",
+      "rows": [
+        ".*24",
+        ".*2 i18 i19 i20 i18 i19 i20 .*8 i18 i19 i20 . i147 i148 .*2",
+        ".*2 i48 i49 i50 i48 i49 i50 .*2 i325 i326 i327 .*3 i48 i49 i50 . i177 i178 .*2",
+        ". i259 i78 i79 i80 i78 i79 i80 .*8 i78 i79 i80 .*5",
+        ".*7 i259 .*8 i259 .*7",
+        ".*4 i147 i148 .*13 i266 .*4",
+        ".*2 i269 . i177 i178 .*12 i325 i326 i327 .*3",
+        ".*2 i299 .*7 i266 .*2 i266 .*10",
+        ".*4 i266 .*5 i325 i326 i327 i328 .*10",
+        ".*10 i266 .*2 i266 .*10",
+        ".*24",
+        ".*24",
+        ".*2 i18 i19 i20 .*13 i18 i19 i20 .*3",
+        ".*2 i48 i49 i50 i296 .*12 i48 i49 i50 i296 .*2",
+        ".*2 i78 i79 i80 .*13 i78 i79 i80 i28 .*2",
+        ". i259 .*20 i259 .",
+        ".*24",
+        ".*24"
+      ]
+    },
+    {
+      "id": "AU-001:cobertura",
+      "name": "Cobertura",
+      "rows": [
+        ".*24",
+        ". i24 .*6 i24 . i145 . i145 .*2 i24 .*6 i24 .",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*19 i145 .*4",
+        ".*24",
+        ".*11 i145 i237 .*11",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "AU-001:spawn",
+      "name": "Entrada",
+      "x": 11,
+      "y": 16,
+      "type": "interação",
+      "data": {
+        "action": "spawn",
+        "app": "avatar-upgrade"
+      }
+    },
+    {
+      "id": "AU-001:masters",
+      "name": "Biblioteca de Mestres",
+      "x": 4,
+      "y": 4,
+      "type": "interação",
+      "data": {
+        "action": "masters",
+        "app": "avatar-upgrade"
+      }
+    },
+    {
+      "id": "AU-001:missions",
+      "name": "Quadro de missões",
+      "x": 11,
+      "y": 3,
+      "type": "interação",
+      "data": {
+        "action": "missions",
+        "app": "avatar-upgrade"
+      }
+    },
+    {
+      "id": "AU-001:campaigns",
+      "name": "Campanhas",
+      "x": 17,
+      "y": 4,
+      "type": "interação",
+      "data": {
+        "action": "campaigns",
+        "app": "avatar-upgrade"
+      }
+    },
+    {
+      "id": "AU-001:forge",
+      "name": "Avatar Forge",
+      "x": 3,
+      "y": 8,
+      "type": "interação",
+      "data": {
+        "action": "avatar_forge",
+        "app": "avatar-upgrade"
+      }
+    },
+    {
+      "id": "AU-001:agenda",
+      "name": "Planejamento e agenda",
+      "x": 19,
+      "y": 7,
+      "type": "interação",
+      "data": {
+        "action": "planning",
+        "app": "avatar-upgrade"
+      }
+    },
+    {
+      "id": "AU-001:skills",
+      "name": "Árvore de habilidades",
+      "x": 3,
+      "y": 15,
+      "type": "interação",
+      "data": {
+        "action": "skills",
+        "app": "avatar-upgrade"
+      }
+    },
+    {
+      "id": "AU-001:achievements",
+      "name": "Conquistas",
+      "x": 19,
+      "y": 15,
+      "type": "interação",
+      "data": {
+        "action": "achievements",
+        "app": "avatar-upgrade"
+      }
+    },
+    {
+      "id": "AU-001:communal",
+      "name": "Mesa comunal",
+      "x": 11,
+      "y": 11,
+      "type": "interação",
+      "data": {
+        "action": "cooperation",
+        "app": "avatar-upgrade"
+      }
+    }
+  ]
+}
