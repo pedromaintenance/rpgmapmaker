@@ -5,6 +5,43 @@ Editor de mapas 2D por tiles, independente de engine. A primeira versão funcion
 ## Como testar
 Abra `index.html` num navegador moderno ou publique a raiz do repositório no GitHub Pages. Use o atlas demonstrativo original ou importe arquivos seus. O editor não inclui assets de RPG Maker nem exige uma instalação dele.
 
+## v0.2.2 — Biblioteca local e pacotes de tilesets
+
+O editor agora permite salvar, exportar e importar **tilesets completos configurados**, sem depender de um mapa.
+
+- **Exportar tileset:** salva o atlas ativo como `nome.tileset.json`, incluindo a imagem original incorporada, o ID estável, as dimensões e o recorte, o perfil, a origem/licença, todos os nomes/tags, colisões, animações e autotiles.
+- **Salvar na biblioteca:** guarda o atlas ativo no IndexedDB local, em uma base separada dos projetos. A biblioteca permanece disponível ao abrir outros mapas ou recarregar o navegador.
+- **Importar tileset:** aceita um ou vários pacotes exportados pelo editor. São validados antes de serem guardados na biblioteca; arquivos inválidos são reportados individualmente.
+- **Biblioteca local:** permite buscar por nome, tags, origem ou licença, carregar um tileset em qualquer mapa, exportá-lo novamente ou remover somente a cópia da biblioteca. Os arquivos já exportados e os mapas não são apagados.
+- Carregar um pacote mantém o ID. Se o ID já estiver presente, a atualização de propriedades exige confirmação; se a origem ou a geometria da grade divergir, o editor rejeita a substituição para proteger referências existentes.
+- O catálogo sem imagens continua separado, em **Gerenciar catálogo**. É útil para compartilhar metadados ou gerar mapas aqui sem transmitir imagens.
+
+### Formato de pacote portátil
+
+```json
+{
+  "format": "rpg-map-maker-tileset",
+  "version": 1,
+  "tileset": {
+    "id": "ID original do atlas",
+    "name": "Nome",
+    "source": "arquivo.png",
+    "profile": "generic",
+    "tileWidth": 16,
+    "tileHeight": 16,
+    "margin": 0,
+    "spacing": 0,
+    "columns": 1,
+    "rows": 1,
+    "license": "Origem / licença",
+    "image": "data:image/png;base64,...",
+    "tiles": [{"id": 0, "name": "Tile 0", "tags": [], "collision": false, "animation": null}]
+  }
+}
+```
+
+O campo `image` deve conter a imagem real e válida; a expressão acima é apenas ilustrativa. Pacotes têm limite de 40 MB. Um arquivo de catálogo, sem a imagem, não é um pacote completo. Todo processamento ocorre localmente; a biblioteca não sincroniza entre dispositivos. Exporte os pacotes para manter cópias independentes e importe-os novamente em outro navegador quando necessário. Respeite as condições de licença, especialmente para distribuição.
+
 ## v0.2.1 — Fluxo externo de mapas
 
 O RPG Map Maker é exclusivamente um editor de mapas e tilesets. Não possui gerador de mapas, modelos de linguagem, prompt ou geração procedural de cenários. A criação automática de layouts acontece fora do editor (por exemplo, em uma conversa com uma IA).
