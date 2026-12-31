@@ -62,3 +62,14 @@
 - [ ] Ferramentas de revisão de mapas importados e correção manual
 
 **Diretriz de produto:** a criação automática de mapas ocorre fora da ferramenta. O editor somente importa, interpreta, valida, permite edição manual e exporta.
+
+## v0.3.1 — Autotiles nativos 2000/2003
+- [x] Reconhecimento automático da grade 480×256 dos bancos existentes
+- [x] Blocos D: 47 formas por vizinhança de oito células, relação de padrão-pai
+- [x] Água A1/A2 e B: costa, interior, profundidade, animação em três fases
+- [x] Bloco C: quatro quadros de animação vertical
+- [x] Paleta de terrenos, opção fragmento bruto, referências JSON estáveis
+- [x] Testes de 256 combinações de vizinhos e integração com banco/layout
+- [ ] Refinar regras de profundidade e compatibilidade pixel a pixel com mapas de referência do editor original
+- [ ] Autotiles próprios de XP, VX/Ace, MV/MZ e terrenos de atlas genéricos
+- [ ] Composições de objetos e estruturas (casas, barcos, torres) com âncoras e presets
