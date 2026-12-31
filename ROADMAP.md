@@ -10,14 +10,18 @@
 - [x] Exportação/importação RMM JSON v1 e armazenamento local
 
 ## v0.2 — Estúdio de tilesets
-- [ ] Visualização integral do atlas com seleção por retângulo e múltiplos tiles
-- [ ] Tags em lote, taxonomia semântica (bioma, material, função, estilo, direção, variante)
+- [x] Visualização integral do atlas com seleção por retângulo e múltiplos tiles
+- [x] Tags em lote, filtro e taxonomia livre (ex.: material:madeira, estilo:pixel)
+- [ ] Taxonomia sugerida com vocabulário controlado
 - [ ] Presets por família de tilesets: separar tiles simples e autotiles; validar com imagens autorizadas
-- [ ] Adaptador de chipset RPG Maker 2000/2003 de composição de subtiles, bordas e água animada
-- [ ] Biblioteca de atlas reutilizável entre mapas; importação de catálogos sem imagens
+- [x] Adaptador manual D para grupos 3×4 (composição de quadrantes, bordas e cantos)
+- [ ] Classificação automática de blocos do chipset 2000/2003, água A/B e animações C; validar com atlas licenciado
+- [x] Importação e exportação de catálogo sem imagens
+- [ ] Biblioteca persistente de atlas reutilizável entre projetos
 
 ## v0.3 — Editor avançado
-- [ ] Carimbos/multi-tiles, seleção, mover/copiar/colar/ferramenta de regiões
+- [x] Carimbos/multi-tiles e seleção de atlas
+- [ ] Seleção de regiões no mapa, mover/copiar/colar
 - [ ] Pan, minimapa, zoom ancorado no cursor, redimensionamento sem perder conteúdo
 - [ ] Regras de autotiling e conectividade por terrenos
 - [ ] Bibliotecas de eventos e propriedades tipadas, preview de animações
