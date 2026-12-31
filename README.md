@@ -131,3 +131,16 @@ Importe somente imagens que você possui ou pode utilizar sob licença. O editor
 A ferramenta não importa mapas nativos de RPG Maker, TMX/TSX ou LDtk, não resolve autotiling de água A/B, importação automática dos grupos nativos ou autotiles das versões posteriores, não executa eventos, nem realiza geração de mapas ou interpretação de linguagem natural por design. A geração é externa. O estado local depende da persistência do navegador; exporte JSON para backup. Perfis são presets de tamanho; o D é um adaptador manual, não uma importação integral de chipsets. A composição ainda não foi validada com um chipset 2003 de terceiros autorizado.
 
 Veja [ROADMAP.md](ROADMAP.md).
+
+## v0.3.0 — Banco de Tilesets
+
+O banco é independente de mapas e fica em IndexedDB (mesma origem/perfil do navegador). Não há envio de atlas ao servidor. Importar imagem nova ou salvar propriedades/tags em lote, animação, autotile, metadados e religar imagem atualiza a entrada automaticamente. O seletor inclui entradas do banco ainda não carregadas. Reimportar uma imagem idêntica oferece reutilizar a configuração.
+ 
+- **Banco de Tilesets → Importar JSON:** aceita pacotes individuais existentes e bancos completos. Antes de substituir IDs, valida estrutura, imagens e geometria; confirma atualizações. O banco é mesclado, não apaga entradas ausentes no arquivo.
+- **Exportar banco completo:** JSON `rpg-map-maker-tileset-bank` v1, `tilesets` contém os objetos completos do formato de pacote individual, com imagem. Até 2000 entradas no banco; arquivo de até 256 MB, sujeito à cota do navegador. O limite de 100 tilesets por mapa permanece.
+- **Exportar catálogo p/ ChatGPT:** todos os metadados do banco, IDs e contrato de layout, sem imagens.
+- **Proteger armazenamento:** solicita persistência ao navegador quando suportado; a decisão é do navegador. Limpar dados do site ou trocar de perfil/dispositivo exige restaurar um backup.
+- Importação de layout: resolve automaticamente os IDs referenciados no banco. Mapas completos sem imagens recuperam imagens de atlas com identidade/grade compatível. IDs ausentes ainda produzem erro nos layouts compactos.
+- O projeto do mapa continua com seu salvamento local separado. Não há gerador interno.
+
+Atlas fornecidos pelo usuário não são incluídos no repositório nem na publicação. A distribuição de bancos com imagens depende da licença dos ativos.
