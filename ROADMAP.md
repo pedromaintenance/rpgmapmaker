@@ -73,3 +73,10 @@
 - [ ] Refinar regras de profundidade e compatibilidade pixel a pixel com mapas de referência do editor original
 - [ ] Autotiles próprios de XP, VX/Ace, MV/MZ e terrenos de atlas genéricos
 - [ ] Composições de objetos e estruturas (casas, barcos, torres) com âncoras e presets
+
+## v0.3.2 — Eventos móveis e ativações
+- [x] Arraste de eventos com prévia, proteção contra destino ocupado e cancelamento
+- [x] Edição de coordenadas, desfazer/refazer e preservação dos IDs e dados
+- [x] Ativações independentes do tipo: botão ao lado, pisar e contato
+- [x] JSON completo/compacto com compatibilidade retroativa e testes
+- [ ] Runtime consumidor: interação, movimento, colisões, transferências e execução de eventos
