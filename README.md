@@ -171,3 +171,10 @@ Referências técnicas consultadas: [Makerpendium — AutoTile](https://www.make
 | `touch` | T · azul | Ativar ao tentar entrar em contato com o tile, inclusive se bloqueado. |
 
 As ativações são declarativas e não mudam a colisão dos tiles. A engine deve tratar o contato por tentativa nova de movimento, não por frame, e executar as ações em `data`. O editor não executa gameplay.
+
+## v0.3.3 — Seleção e duplicação de eventos
+
+- Na ferramenta **Evento**, um clique seleciona o tile (contorno branco). Enter ou duplo clique abre as propriedades do evento selecionado; em um tile vazio, abre a criação.
+- Ctrl+C copia o evento selecionado; selecione um tile vazio e Ctrl+V cola. Os botões Copiar/Colar também permitem usar o recurso sem teclado.
+- Cada cópia recebe um novo ID e novas coordenadas. Nome, tipo, ativação e dados são copiados integralmente, sem compartilhamento de objetos mutáveis. É possível colar várias vezes, inclusive após abrir outro mapa na mesma sessão.
+- Colar em tile ocupado é bloqueado; cada colagem é uma operação no histórico de desfazer/refazer. O arraste continua funcionando. A área de transferência é interna à aba do editor, não altera o clipboard do sistema.
