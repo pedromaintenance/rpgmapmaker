@@ -157,3 +157,17 @@ A configuração automática é aplicada aos tilesets com perfil `rm2003`, grade
 - Compatibilidade específica do formato 2000/2003; atlas genéricos continuam com o adaptador D manual. Não há importador de mapas LCF, conversão automática de outros formatos, nem gerador de mapas interno.
 
 Referências técnicas consultadas: [Makerpendium — AutoTile](https://www.makerpendium.de/wiki/AutoTile), [ChipSet](https://www.makerpendium.de/wiki/ChipSet), [EasyRPG Player](https://github.com/EasyRPG/Player/blob/master/src/tilemap_layer.cpp). Implementação independente por regra de quadrantes; nenhuma imagem do RTP foi adicionada ao repositório.
+
+## v0.3.2 — Eventos móveis e formas de ativação
+
+- Na ferramenta **Evento**, clique para criar/editar um evento ou arraste um marcador para outro tile. Soltar fora do mapa, sobre outro evento ou cancelar o gesto não altera o mapa. Desfazer/refazer preserva a identidade e os dados.
+- Também é possível alterar X/Y pelo formulário do evento. O tipo (NPC, tesouro, teleporte etc.) é independente da ativação.
+- O campo opcional `trigger` do evento passa a ser exportado em JSON completo e layout compacto. Arquivos anteriores sem esse campo continuam válidos e usam `action` por padrão.
+
+| trigger | Marcador | Semântica para a engine consumidora |
+| --- | --- | --- |
+| `action` | A · dourado | Ativar com botão quando o jogador estiver num dos quatro tiles ortogonalmente adjacentes. |
+| `step` | P · verde | Ativar ao entrar efetivamente no tile do evento (transição para ocupá-lo). |
+| `touch` | T · azul | Ativar ao tentar entrar em contato com o tile, inclusive se bloqueado. |
+
+As ativações são declarativas e não mudam a colisão dos tiles. A engine deve tratar o contato por tentativa nova de movimento, não por frame, e executar as ações em `data`. O editor não executa gameplay.
