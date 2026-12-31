@@ -144,3 +144,16 @@ O banco é independente de mapas e fica em IndexedDB (mesma origem/perfil do nav
 - O projeto do mapa continua com seu salvamento local separado. Não há gerador interno.
 
 Atlas fornecidos pelo usuário não são incluídos no repositório nem na publicação. A distribuição de bancos com imagens depende da licença dos ativos.
+
+## v0.3.1 — Terrenos inteligentes (chipset RPG Maker 2000/2003)
+
+A configuração automática é aplicada aos tilesets com perfil `rm2003`, grade exata 30×16 (16 px, sem margem ou espaçamento). Não é necessário reimportar os bancos antigos: ao carregar um atlas ou consultar o banco, os metadados inteligentes são derivados sem alterar os IDs originais. As configurações personalizadas de colisão, nomes, tags e animações existentes são preservadas; novas tags identificam as âncoras inteligentes. O JSON de banco exportado inclui a configuração calculada.
+
+- Aba **Terrenos**: reúne os 12 terrenos D, costas A1/A2, água profunda B e as 3 animações C (mais autotiles configurados manualmente); peças vazias marcadas como "não pintar" não aparecem.
+- Cada terreno D é composto por quatro quadrantes de 8×8, com 47 padrões possíveis derivados da presença dos oito vizinhos. Bordas externas e cantos côncavos são resolvidos ao desenhar. O padrão-pai é inferido por igualdade exata de pixels entre a amostra de fundo e as amostras de outros terrenos; o terreno-pai continua através de seus filhos.
+- A água utiliza a arte de costa do bloco A quando toca terreno e os padrões de água do bloco B no interior. A1 e A2 permitem duas costas (a imagem define sua aparência), B representa água profunda, e as animações usam 0–1–2–1. A transição shallow/deep considera os vizinhos; as células fora do mapa continuam o terreno na borda do mapa. C possui quatro quadros verticais; cascatas conectam com água.
+- Pincel, preenchimento, retângulo, borracha, desfazer e importação de layout utilizam a mesma regra de renderização; a célula guarda o ID da âncora, não uma variante fixa. A composição é por camada. Para escolher um fragmento fixo, use **Pintar fragmento bruto**; seleções retangulares de atlas/carimbos também preservam fragmentos brutos. A referência JSON pode conter `raw:true`, que desativa composição e animação. Layouts antigos que usavam um ID de âncora como fragmento agora são interpretados como terreno inteligente, a menos que tenham `raw:true`.
+- IDs lógicos (índices físicos no nosso JSON, não IDs LCF): A1=0, A2=3, B=120, C=123–125; D=240,243,360,363,6,9,126,129,246,249,366,369. O catálogo exporta os metadados para a engine consumidora; a engine externa precisa implementar as mesmas regras.
+- Compatibilidade específica do formato 2000/2003; atlas genéricos continuam com o adaptador D manual. Não há importador de mapas LCF, conversão automática de outros formatos, nem gerador de mapas interno.
+
+Referências técnicas consultadas: [Makerpendium — AutoTile](https://www.makerpendium.de/wiki/AutoTile), [ChipSet](https://www.makerpendium.de/wiki/ChipSet), [EasyRPG Player](https://github.com/EasyRPG/Player/blob/master/src/tilemap_layer.cpp). Implementação independente por regra de quadrantes; nenhuma imagem do RTP foi adicionada ao repositório.
