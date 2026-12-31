@@ -85,3 +85,11 @@
 - [x] Seleção explícita de tile/evento; Enter ou duplo clique cria/edita
 - [x] Copiar/colar com atalhos e botões; IDs independentes, dados preservados
 - [x] Colagens repetidas na sessão, proteção contra substituição e histórico de edição
+
+## v0.3.4 — Charsets e movimento de eventos
+- [x] Importar folhas RM2000/2003 em lote, recorte por especificação e transparência configurável
+- [x] Banco local persistente, backup JSON, nomes e tags por personagem
+- [x] Gráficos de eventos, direção, repouso e animação
+- [x] Movimento parado, aleatório e por rota; prévia não destrutiva, colisões e exportação declarativa
+- [ ] Seletor de rotas visual no mapa, pausas e comandos de rota
+- [ ] Profundidade dos personagens em relação às camadas de cobertura e outros formatos de spritesheets
