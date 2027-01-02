@@ -8,7 +8,7 @@ Baseline funcional: v0.3.4. Escopo documental; não adicionar funcionalidades.
 | D1 | Entregas registradas; revisão aberta | Inventário, AGENTS, glossário, matriz de rastreabilidade |
 | D2 | Entregas registradas; revisão aberta | Arquitetura, algoritmos, ADRs |
 | D3 | Entregas registradas; revisão aberta | Schemas e dicionário de propriedades |
-| D4 | Em andamento | Manual, tutoriais e exemplos |
+| D4 | Entregas registradas; revisão aberta | Manual, tutoriais e exemplos |
 | D5 | Pendente | Integração e protocolos IA |
 | D6 | Pendente | Portal e auditoria final |
 
@@ -53,3 +53,6 @@ Quatro guias de eventos, charsets, movimento e oficina habitada. Base index.html
 
 ## D4.4 — Projetos guiados
 Quatro layouts demo e tutoriais, índice em docs/examples. Verificação estática RLE e BFS cardinal: [{"id":"communal-room","reachable":137,"events":3,"widths":true},{"id":"village","reachable":352,"events":3,"widths":true},{"id":"dungeon","reachable":204,"events":3,"widths":true},{"id":"coast","reachable":254,"events":2,"widths":true}]. Sem ocupação por eventos, sem teste no navegador. Próximo D4.5. Revisão aberta.
+
+## D4.5 — Persistência e backups
+Cinco guias de salvamento, formatos, bibliotecas, backup e diagnóstico. Fonte: index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Procedimentos propostos, restauração real e screenshots pendentes D6. D4 entregas registradas; não equivale a aceite. Próximo D5.1 runtime. Google Apps somente roadmap. Revisão aberta.
