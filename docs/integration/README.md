@@ -1,0 +1,8 @@
+# Integração com jogos — D5
+Proposta de contrato consumidor v0.1, baseada no formato de autoria v1 do editor v0.3.4. Não é API implementada nem altera o formato existente.
+- [Carregamento e recursos](runtime-contract.md)
+- [Renderização e navegação](runtime-rendering.md)
+- [Eventos e simulação](runtime-events.md)
+- [Persistência e transições](runtime-state.md)
+- [Aceite e casos de teste](runtime-conformance.md)
+D5.2 Avatar Upgrade e D5.3 Mestre da Carcaça definirão adaptadores específicos. Banco privado Google Apps permanece exclusivamente no roadmap.
