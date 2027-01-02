@@ -19,3 +19,10 @@ Percurso proposto: primeiro mapa → recursos e terrenos (D4.2) → eventos e NP
 - [charsets](../manual/charsets.md)
 - [npc-movement](../manual/npc-movement.md)
 - [inhabited-workshop](../manual/inhabited-workshop.md)
+
+## Preservação do acervo
+- [local-storage](../manual/local-storage.md)
+- [import-export](../manual/import-export.md)
+- [library-management](../manual/library-management.md)
+- [backups](../manual/backups.md)
+- [troubleshooting](../manual/troubleshooting.md)
