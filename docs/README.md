@@ -42,3 +42,6 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 
 ## Contratos formais — D3.1
 - [Dicionário de dados e formatos](contracts/README.md)
+
+## D3.2 — JSON Schemas
+[Especificações estruturais](schemas/README.md)
