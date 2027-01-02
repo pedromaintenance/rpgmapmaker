@@ -41,3 +41,6 @@ Seis envelopes e definições compartilhadas em docs/schemas. Sete JSONs relidos
 
 ## D3.4 — Fixtures
 24 casos sintéticos; 24/24 expectativas estruturais coincidiram com avaliador parcial independente JS. Script Python padrão fornecido, não executado; semântica, roundtrip e imagens pendentes D6. Entregas D3 registradas, sem certificação nem aprovação. Próximo D4.1 manual. Revisão aberta.
+
+## D4.1 — Fundamentos e interface
+Seis documentos em getting-started e manual, baseados no index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Exercício ainda não executado no navegador; screenshots pendentes. Próximo D4.2. Revisão aberta.
