@@ -47,3 +47,6 @@ Seis documentos em getting-started e manual, baseados no index.html blob 03cdeab
 
 ## D4.2 — Recursos e terrenos
 Quatro guias: tilesets, camadas, autotiles e oficina prática. Base index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Exercícios e screenshots ainda pendentes de verificação no navegador. Próximo D4.3. Banco privado apenas roadmap. Revisão aberta.
+
+## D4.3 — Eventos e NPCs
+Quatro guias de eventos, charsets, movimento e oficina habitada. Base index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Exercícios e screenshots pendentes de reprodução. Próximo D4.4. Banco privado somente roadmap. Revisão aberta.
