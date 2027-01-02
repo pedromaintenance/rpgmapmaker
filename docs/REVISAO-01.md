@@ -23,3 +23,6 @@ Glossário, matriz de 24 capacidades e registro de 12 limitações adicionados. 
 
 ## D2.1 — Arquitetura
 Sete referências em docs/architecture produzidas a partir do blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Estado, histórico, persistência, renderização, modelo e resolução documentados. D2 permanece em andamento: algoritmos e ADRs pendentes. Sem testes executados ou mudanças funcionais.
+
+## D2.2 — Algoritmos
+Cinco referências em docs/algorithms: composição D, água, edição, NPCs e charsets. Fórmulas, exemplos e excertos do blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Sem execução de testes. D2.3 ADRs pendente; revisão aberta.
