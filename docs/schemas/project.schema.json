@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/project.schema.json",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "rpg-map-maker"
+    },
+    "version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string"
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 4,
+      "maximum": 128
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 4,
+      "maximum": 128
+    },
+    "tileWidth": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 256
+    },
+    "tileHeight": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 256
+    },
+    "tilesets": {
+      "type": "array",
+      "items": {
+        "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/atlas"
+      },
+      "minItems": 1,
+      "maxItems": 100
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/layer"
+      },
+      "minItems": 1,
+      "maxItems": 12
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/event"
+      },
+      "minItems": 0
+    },
+    "charsets": {
+      "type": "array",
+      "items": {
+        "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/charset"
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "format",
+    "version",
+    "name",
+    "width",
+    "height",
+    "tileWidth",
+    "tileHeight",
+    "tilesets",
+    "layers",
+    "events"
+  ]
+}
