@@ -93,3 +93,8 @@
 - [x] Movimento parado, aleatório e por rota; prévia não destrutiva, colisões e exportação declarativa
 - [ ] Seletor de rotas visual no mapa, pausas e comandos de rota
 - [ ] Profundidade dos personagens em relação às camadas de cobertura e outros formatos de spritesheets
+
+## Ciclo documental — v0.3.4
+- [x] Manual de operação, arquitetura, contrato JSON, protocolo IA e checklist de validação.
+- [x] Índice central em [docs/README.md](docs/README.md).
+- [ ] Retomar desenvolvimento funcional após revisão do usuário.
