@@ -5,7 +5,7 @@ Baseline funcional: v0.3.4. Escopo documental; não adicionar funcionalidades.
 
 | Etapa | Estado | Entregável |
 |---|---|---|
-| D1 | Em andamento | Inventário, AGENTS, glossário, matriz de rastreabilidade |
+| D1 | Entregas registradas; revisão aberta | Inventário, AGENTS, glossário, matriz de rastreabilidade |
 | D2 | Pendente | Arquitetura, algoritmos, ADRs |
 | D3 | Pendente | Schemas e dicionário de propriedades |
 | D4 | Pendente | Manual, tutoriais e exemplos |
@@ -17,3 +17,6 @@ Inspeção de index.html (blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d); invent
 
 ## Aceite
 Cada etapa deve registrar evidências, lacunas e pendências. O término de D6 não encerra automaticamente a revisão. Somente aprovação explícita do produtor permite alterar o estado para concluída.
+
+## Registro D1.2
+Glossário, matriz de 24 capacidades e registro de 12 limitações adicionados. Confronto inicial de validate, normalizeLayout, validateEventVisual e movimento com contratos. Testes inspecionados, não executados. Auditoria de propriedades exaustiva fica em D3. Próximo passo D2.1: arquitetura e fluxo de dados. Nenhuma aprovação presumida.
