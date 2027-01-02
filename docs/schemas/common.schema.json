@@ -1,0 +1,815 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json",
+  "$defs": {
+    "direction": {
+      "enum": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ]
+    },
+    "graphic": {
+      "type": "object",
+      "properties": {
+        "charset": {
+          "type": "string",
+          "minLength": 1
+        },
+        "slot": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "direction": {
+          "enum": [
+            "up",
+            "right",
+            "down",
+            "left"
+          ]
+        },
+        "frame": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "animateIdle": {
+          "type": "boolean"
+        },
+        "frameMs": {
+          "type": "integer",
+          "minimum": 50,
+          "maximum": 2000
+        }
+      },
+      "required": [
+        "charset",
+        "slot",
+        "direction",
+        "frame",
+        "animateIdle",
+        "frameMs"
+      ]
+    },
+    "movement": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "fixed",
+            "wander",
+            "route"
+          ]
+        },
+        "stepMs": {
+          "type": "integer",
+          "minimum": 150,
+          "maximum": 10000
+        },
+        "radius": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        "route": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "up",
+              "right",
+              "down",
+              "left"
+            ]
+          },
+          "minItems": 0,
+          "maxItems": 128
+        },
+        "loop": {
+          "type": "boolean"
+        },
+        "through": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "type",
+        "stepMs",
+        "radius",
+        "route",
+        "loop",
+        "through"
+      ],
+      "if": {
+        "properties": {
+          "type": {
+            "const": "route"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "route": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "x": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "trigger": {
+          "enum": [
+            "action",
+            "step",
+            "touch"
+          ]
+        },
+        "data": {},
+        "graphic": {
+          "anyOf": [
+            {
+              "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/graphic"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "movement": {
+          "anyOf": [
+            {
+              "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/movement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "x",
+        "y",
+        "name",
+        "type"
+      ]
+    },
+    "layoutEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "x": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "trigger": {
+          "enum": [
+            "action",
+            "step",
+            "touch"
+          ]
+        },
+        "data": {},
+        "graphic": {
+          "anyOf": [
+            {
+              "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/graphic"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "movement": {
+          "anyOf": [
+            {
+              "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/movement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "name",
+        "type"
+      ]
+    },
+    "tileRef": {
+      "type": "object",
+      "properties": {
+        "set": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tile": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4095
+        },
+        "raw": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "set",
+        "tile"
+      ]
+    },
+    "tile": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4095
+        },
+        "name": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "collision": {
+          "type": "boolean"
+        },
+        "animation": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "frames": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 4095
+                  },
+                  "minItems": 1
+                },
+                "frameMs": {
+                  "type": "integer",
+                  "minimum": 50,
+                  "maximum": 10000
+                }
+              },
+              "required": [
+                "frames",
+                "frameMs"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "autotile": {
+          "anyOf": [
+            {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "const": "rm2003-d"
+                    },
+                    "anchor": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 4095
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "anchor"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "const": "rm2003-water"
+                    },
+                    "anchor": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 4095
+                    },
+                    "waterType": {
+                      "enum": [
+                        "a1",
+                        "a2",
+                        "deep"
+                      ]
+                    },
+                    "frameMs": {
+                      "type": "integer",
+                      "minimum": 50,
+                      "maximum": 10000
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "anchor",
+                    "waterType",
+                    "frameMs"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "tags",
+        "collision"
+      ],
+      "not": {
+        "required": [
+          "animation",
+          "autotile"
+        ],
+        "properties": {
+          "animation": {
+            "type": "object"
+          },
+          "autotile": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "atlas": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "columns": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4096
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4096
+        },
+        "tileWidth": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        },
+        "tileHeight": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        },
+        "margin": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8192
+        },
+        "spacing": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8192
+        },
+        "tiles": {
+          "type": "array",
+          "items": {
+            "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/tile"
+          },
+          "minItems": 1,
+          "maxItems": 4096
+        },
+        "image": {
+          "type": "string",
+          "pattern": "^data:image/(png|jpeg|webp|bmp|gif);base64,"
+        },
+        "profile": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string"
+        },
+        "nativeAutotiles": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "source",
+        "columns",
+        "rows",
+        "tileWidth",
+        "tileHeight",
+        "margin",
+        "spacing",
+        "tiles"
+      ]
+    },
+    "charset": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "profile": {
+          "const": "rm2003"
+        },
+        "image": {
+          "type": "string",
+          "pattern": "^data:image/png;base64,[A-Za-z0-9+/=]+$"
+        },
+        "characters": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 8,
+          "prefixItems": [
+            {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "const": 0
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "slot",
+                "name",
+                "tags"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "const": 1
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "slot",
+                "name",
+                "tags"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "const": 2
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "slot",
+                "name",
+                "tags"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "const": 3
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "slot",
+                "name",
+                "tags"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "const": 4
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "slot",
+                "name",
+                "tags"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "const": 5
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "slot",
+                "name",
+                "tags"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "const": 6
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "slot",
+                "name",
+                "tags"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "const": 7
+                },
+                "name": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "slot",
+                "name",
+                "tags"
+              ]
+            }
+          ],
+          "items": false
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "source",
+        "profile",
+        "characters"
+      ]
+    },
+    "layer": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "visible": {
+          "type": "boolean"
+        },
+        "cells": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/tileRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minItems": 16,
+          "maxItems": 16384
+        }
+      },
+      "required": [
+        "name",
+        "visible",
+        "cells"
+      ]
+    },
+    "layoutLayer": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "visible": {
+          "type": "boolean"
+        },
+        "cells": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/tileRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minItems": 16,
+          "maxItems": 16384
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^\\s*(?:[A-Za-z0-9_-]{1,32}|\\.)(?:\\*[1-9][0-9]*)?(?:\\s+(?:[A-Za-z0-9_-]{1,32}|\\.)(?:\\*[1-9][0-9]*)?)*\\s*$"
+          },
+          "minItems": 4,
+          "maxItems": 128
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "rows"
+          ],
+          "not": {
+            "required": [
+              "cells"
+            ]
+          }
+        },
+        {
+          "required": [
+            "cells"
+          ],
+          "not": {
+            "required": [
+              "rows"
+            ]
+          }
+        }
+      ]
+    },
+    "embeddedAtlas": {
+      "allOf": [
+        {
+          "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/atlas"
+        },
+        {
+          "required": [
+            "image"
+          ]
+        }
+      ]
+    },
+    "embeddedCharset": {
+      "allOf": [
+        {
+          "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/charset"
+        },
+        {
+          "required": [
+            "image"
+          ]
+        }
+      ]
+    }
+  }
+}
