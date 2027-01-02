@@ -1,0 +1,19 @@
+# Revisão documental 01
+
+**Estado: ABERTA — aprovação do produtor pendente.**
+Baseline funcional: v0.3.4. Escopo documental; não adicionar funcionalidades.
+
+| Etapa | Estado | Entregável |
+|---|---|---|
+| D1 | Em andamento | Inventário, AGENTS, glossário, matriz de rastreabilidade |
+| D2 | Pendente | Arquitetura, algoritmos, ADRs |
+| D3 | Pendente | Schemas e dicionário de propriedades |
+| D4 | Pendente | Manual, tutoriais e exemplos |
+| D5 | Pendente | Integração e protocolos IA |
+| D6 | Pendente | Portal e auditoria final |
+
+## Registro D1
+Inspeção de index.html (blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d); inventário de 137 funções nomeadas e três bases IndexedDB. AGENTS.md registra diretrizes e separação de responsabilidades. Ainda faltam glossário, rastreabilidade funcional e confronto detalhado dos contratos com validadores. Nenhum teste funcional executado nesta etapa.
+
+## Aceite
+Cada etapa deve registrar evidências, lacunas e pendências. O término de D6 não encerra automaticamente a revisão. Somente aprovação explícita do produtor permite alterar o estado para concluída.
