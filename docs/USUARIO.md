@@ -30,3 +30,6 @@ Salvamento local do projeto é explícito e guarda o projeto corrente. Bancos fi
 - NPC imóvel: confira movimento, intervalo e obstáculos.
 - Versão antiga: recarregue o editor e confira a versão exibida.
 - Falha de armazenamento: exporte imediatamente e verifique a cota do navegador.
+
+## Percurso de aprendizagem
+[Comece aqui](getting-started/README.md) · [Interface](manual/interface.md) · [Ferramentas](manual/tools.md) · [Atalhos](manual/shortcuts.md)
