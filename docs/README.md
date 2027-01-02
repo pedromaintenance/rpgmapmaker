@@ -50,3 +50,9 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 
 ## Percurso de aprendizagem
 [Comece aqui](getting-started/README.md) · [Interface](manual/interface.md) · [Ferramentas](manual/tools.md) · [Atalhos](manual/shortcuts.md)
+
+## Recursos e terrenos
+- [tilesets](manual/tilesets.md)
+- [layers](manual/layers.md)
+- [autotiles](manual/autotiles.md)
+- [resource-workshop](manual/resource-workshop.md)
