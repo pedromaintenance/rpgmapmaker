@@ -1,0 +1,103 @@
+{
+  "format": "rpg-map-maker-layout",
+  "version": 1,
+  "name": "Costa didática",
+  "width": 24,
+  "height": 16,
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "legend": {
+    "t0": {
+      "set": "demo",
+      "tile": 0
+    },
+    "t16": {
+      "set": "demo",
+      "tile": 16
+    },
+    "t13": {
+      "set": "demo",
+      "tile": 13
+    },
+    "t2": {
+      "set": "demo",
+      "tile": 2
+    },
+    "t6": {
+      "set": "demo",
+      "tile": 6
+    }
+  },
+  "layers": [
+    {
+      "id": "floor",
+      "name": "Piso",
+      "visible": true,
+      "rows": [
+        "t0*4 t16 t0*7 t13*3 t2*9",
+        "t0*4 t16 t0*7 t13*3 t2*9",
+        "t0*4 t16 t0*7 t13*3 t2*9",
+        "t0*4 t16 t0*7 t13*3 t2*9",
+        "t0*4 t16 t0*7 t13*3 t2*9",
+        "t0*4 t16 t0*8 t13*3 t2*8",
+        "t0*4 t16 t0*8 t13*3 t2*8",
+        "t0*4 t16 t0*8 t13*3 t2*8",
+        "t16*13 t13*3 t2*8",
+        "t0*4 t16 t0*8 t13*3 t2*8",
+        "t0*4 t16 t0*9 t13*3 t2*7",
+        "t0*4 t16 t0*9 t13*3 t2*7",
+        "t0*4 t16 t0*9 t13*3 t2*7",
+        "t0*4 t16 t0*9 t13*3 t2*7",
+        "t0*4 t16 t0*9 t13*3 t2*7",
+        "t0*4 t16 t0*10 t13*3 t2*6"
+      ]
+    },
+    {
+      "id": "objects",
+      "name": "Objetos",
+      "visible": true,
+      "rows": [
+        ".*24",
+        ".*24",
+        ".*2 t6 .*21",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*2 t6 .*21",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*2 t6 .*21",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*2 t6 .*21",
+        ".*24"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "coast-0",
+      "x": 10,
+      "y": 8,
+      "name": "Mirante",
+      "type": "interação",
+      "trigger": "action",
+      "data": {
+        "action": "example_0"
+      }
+    },
+    {
+      "id": "coast-1",
+      "x": 4,
+      "y": 15,
+      "name": "Saída",
+      "type": "interação",
+      "trigger": "step",
+      "data": {
+        "action": "example_1"
+      }
+    }
+  ]
+}
