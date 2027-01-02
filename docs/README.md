@@ -39,3 +39,6 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 
 ## Decisões arquiteturais — D2.3
 - [Índice de ADRs](adr/README.md)
+
+## Contratos formais — D3.1
+- [Dicionário de dados e formatos](contracts/README.md)
