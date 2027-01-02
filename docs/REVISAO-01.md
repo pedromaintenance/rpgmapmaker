@@ -9,7 +9,7 @@ Baseline funcional: v0.3.4. Escopo documental; não adicionar funcionalidades.
 | D2 | Entregas registradas; revisão aberta | Arquitetura, algoritmos, ADRs |
 | D3 | Entregas registradas; revisão aberta | Schemas e dicionário de propriedades |
 | D4 | Entregas registradas; revisão aberta | Manual, tutoriais e exemplos |
-| D5 | Pendente | Integração e protocolos IA |
+| D5 | Em andamento | Integração e protocolos IA |
 | D6 | Pendente | Portal e auditoria final |
 
 ## Registro D1
@@ -56,3 +56,6 @@ Quatro layouts demo e tutoriais, índice em docs/examples. Verificação estáti
 
 ## D4.5 — Persistência e backups
 Cinco guias de salvamento, formatos, bibliotecas, backup e diagnóstico. Fonte: index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Procedimentos propostos, restauração real e screenshots pendentes D6. D4 entregas registradas; não equivale a aceite. Próximo D5.1 runtime. Google Apps somente roadmap. Revisão aberta.
+
+## D5.1 — Contrato consumidor
+Seis documentos em docs/integration, incluindo 22 casos de aceite propostos. Contrato runtime v0.1 é proposta, formato editor v1 inalterado. Sem implementação ou testes runtime. Próximo D5.2 Avatar Upgrade. Revisão aberta.
