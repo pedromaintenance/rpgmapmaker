@@ -102,8 +102,8 @@
 ## Revisão documental 01 — acompanhamento
 - [x] D1: inventário e rastreabilidade.
 - [x] D2: arquitetura, algoritmos e ADRs retrospectivos.
-- [ ] D3: contratos formais.
-- [ ] D4: manual e tutoriais.
+- [x] D3: contratos formais (entregas registradas; auditoria pendente).
+- [x] D4: manual e tutoriais (entregas registradas; reprodução pendente).
 - [ ] D5: integração e IA.
 - [ ] D6: portal e auditoria.
 - [ ] Aprovação explícita do produtor. Revisão aberta; entregas não equivalem a aceite.
