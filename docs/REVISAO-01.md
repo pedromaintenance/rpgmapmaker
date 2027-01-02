@@ -32,3 +32,6 @@ Dez ADRs retrospectivos e índice em docs/adr. Alternativas e justificativas rec
 
 ## D3.1 — Dicionário de dados
 Sete documentos em docs/contracts, seis formatos, propriedades e diferenças de normalização. Fonte: blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Leitura estática, sem testes. Próximo D3.2: schemas. Revisão aberta.
+
+## D3.2 — Schemas
+Seis envelopes e definições compartilhadas em docs/schemas. Sete JSONs relidos e 22 referências resolvidas estaticamente. Perfil recomendado, não equivalência integral ao parser. Meta-schema e fixtures pendentes. Próximo D3.3. Revisão aberta.
