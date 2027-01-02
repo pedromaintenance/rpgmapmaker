@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/tileset-bank.schema.json",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "rpg-map-maker-tileset-bank"
+    },
+    "version": {
+      "const": 1
+    },
+    "tilesets": {
+      "type": "array",
+      "items": {
+        "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/embeddedAtlas"
+      },
+      "minItems": 0,
+      "maxItems": 2000
+    }
+  },
+  "required": [
+    "format",
+    "version",
+    "tilesets"
+  ]
+}
