@@ -1,0 +1,9 @@
+# Eventos e simulação — proposta
+## Despacho
+type é classificação livre; trigger define momento, padrão action. action: botão em vizinho cardinal na direção escolhida; step: entrada confirmada; touch: tentativa de contato inclusive bloqueado. Proposta de ordem: avaliar destino e ocupação, emitir touch quando houver evento elegível, reavaliar se ação mudar mapa/colisão, confirmar deslocamento se permitido, emitir step. Transição cancela sequência antiga. Não disparar action automaticamente. Debounce por tentativa/entrada, não por frame. Política de múltiplos eventos: ordem declarada ou rejeição explícita; não depender de IDs duplicados.
+## Dados
+Registro de handlers permitido por jogo; exemplo data={"action":"open_library"} somente se handler registrado. Validar payload por ação, permissões e estado; ação desconhecida gera diagnóstico sem executar código. Não usar eval, URLs arbitrárias ou credenciais no mapa. Ações de economia, combate e recompensas devem ser autorizadas pelo sistema consumidor, não pelo JSON.
+## NPC
+Âncora de autoria imutável. Estado runtime: posição, direção, índice de rota, último passo, conclusão. fixed, wander, route; ausência/null usa DEFAULT_MOVEMENT documentado. Para paridade: tentativa bloqueada não avança índice, loop reinicia índice sem teleportar, um passo por chamada elegível, wander sorteia cardinal e respeita raio. Ordem sequencial e RNG injetável para testes. Simulação de milhares de habitantes pode usar agendamento próprio fora da tela, desde que adaptador declare diferenças; não confundir prévia com IA de jogo.
+## Gráficos
+graphic opcional; ausência não elimina evento. Resolver charset/slot, direção up/right/down/left, quadro 0–2; ciclo 0,1,2,1 durante movimento ou animateIdle. Tempo por quadro em ms. Não confundir identidade do personagem do jogo com ID da folha.
