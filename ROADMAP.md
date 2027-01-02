@@ -107,3 +107,24 @@
 - [ ] D5: integração e IA.
 - [ ] D6: portal e auditoria.
 - [ ] Aprovação explícita do produtor. Revisão aberta; entregas não equivalem a aceite.
+
+
+## Futuro — Banco privado de recursos (Google Apps)
+**Status:** planejado, sem implementação; versão a definir após aprovação da revisão documental 01.
+
+**Objetivo:** permitir que cada usuário salve, consulte e reutilize sua biblioteca privada de tilesets e charsets configurados, inclusive em outros dispositivos, sem publicar imagens no GitHub.
+
+- [ ] Definir integração com Google Apps Script, autenticação Google e autorização por proprietário, verificadas no servidor.
+- [ ] Avaliar Google Drive privado para imagens e Google Sheets para índice/metadados, ou alternativa adequada às quotas e ao volume.
+- [ ] Salvar imagens e configurações completas: IDs estáveis, geometria, tags, colisões, autotiles, animações, slots e nomes de personagens.
+- [ ] Consultar, pesquisar, filtrar, carregar, atualizar e excluir recursos do banco privado pelo editor.
+- [ ] Resolver recursos ausentes de mapas por ID, consultando o banco privado autorizado quando necessário, mediante consentimento do usuário.
+- [ ] Preservar IndexedDB, edição offline e importação/exportação JSON; definir sincronização explícita, cache local e tratamento de conflitos sem sobrescrita silenciosa.
+- [ ] Avaliar autenticação do frontend estático, CORS, quotas, limites de transferência, integridade e recuperação de backups antes de escolher a arquitetura final.
+- [ ] Garantir isolamento entre usuários, acesso mínimo, ausência de credenciais no código público e nenhuma publicação automática de assets privados.
+- [ ] Testar acesso não autorizado, troca de conta, restauração em outro dispositivo, falhas de rede, conflitos de identidade e compatibilidade com mapas antigos.
+- [ ] Atualizar ADRs de persistência, privacidade e distribuição e os contratos de interoperabilidade quando a arquitetura for aprovada.
+
+**Critério de aceite futuro:** um usuário autorizado consegue recuperar seus tilesets e charsets configurados em outro dispositivo, mantendo IDs e metadados, sem expor a biblioteca a terceiros e sem perder a capacidade de trabalhar localmente.
+
+Nenhum backend, planilha, pasta, credencial ou alteração funcional deve ser criado nesta fase documental. A proposta de Drive + Sheets é hipótese de arquitetura, não decisão definitiva.
