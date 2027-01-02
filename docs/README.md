@@ -36,3 +36,6 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 - [editing.md](algorithms/editing.md)
 - [npc-movement.md](algorithms/npc-movement.md)
 - [charsets.md](algorithms/charsets.md)
+
+## Decisões arquiteturais — D2.3
+- [Índice de ADRs](adr/README.md)
