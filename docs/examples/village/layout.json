@@ -1,0 +1,110 @@
+{
+  "format": "rpg-map-maker-layout",
+  "version": 1,
+  "name": "Vila didática",
+  "width": 24,
+  "height": 18,
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "legend": {
+    "t0": {
+      "set": "demo",
+      "tile": 0
+    },
+    "t16": {
+      "set": "demo",
+      "tile": 16
+    },
+    "t4": {
+      "set": "demo",
+      "tile": 4
+    }
+  },
+  "layers": [
+    {
+      "id": "floor",
+      "name": "Piso",
+      "visible": true,
+      "rows": [
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t16*24",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11",
+        "t0*12 t16 t0*11"
+      ]
+    },
+    {
+      "id": "objects",
+      "name": "Objetos",
+      "visible": true,
+      "rows": [
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*3 t4*5 .*8 t4*5 .*3",
+        ".*3 t4*5 .*8 t4*5 .*3",
+        ".*3 t4*5 .*8 t4*5 .*3",
+        ".*3 t4*5 .*8 t4*5 .*3",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*24",
+        ".*3 t4*5 .*8 t4*5 .*3",
+        ".*3 t4*5 .*8 t4*5 .*3",
+        ".*3 t4*5 .*8 t4*5 .*3",
+        ".*3 t4*5 .*8 t4*5 .*3",
+        ".*24",
+        ".*24"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "village-0",
+      "x": 8,
+      "y": 9,
+      "name": "Mercador",
+      "type": "interação",
+      "trigger": "action",
+      "data": {
+        "action": "example_0"
+      }
+    },
+    {
+      "id": "village-1",
+      "x": 12,
+      "y": 9,
+      "name": "Praça",
+      "type": "interação",
+      "trigger": "action",
+      "data": {
+        "action": "example_1"
+      }
+    },
+    {
+      "id": "village-2",
+      "x": 12,
+      "y": 17,
+      "name": "Saída",
+      "type": "interação",
+      "trigger": "step",
+      "data": {
+        "action": "example_2"
+      }
+    }
+  ]
+}
