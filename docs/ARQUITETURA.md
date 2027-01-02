@@ -20,3 +20,12 @@ Execute node tests/core.test.cjs na raiz. A suíte usa Node VM com DOM simulado;
 
 ## Limites conhecidos
 Não há importador LCF, runtime completo, pathfinding, geração procedural interna ou sincronização remota. A prévia não executa triggers. Compatibilidade pixel a pixel de todos os chipsets de terceiros não está certificada. Rotas visuais e profundidade em relação à cobertura permanecem no roadmap.
+
+## Referência aprofundada D2.1
+- [Arquitetura e ciclo de vida](architecture/overview.md)
+- [Modelo de dados](architecture/data-model.md)
+- [Estado do editor](architecture/editor-state.md)
+- [Histórico](architecture/history.md)
+- [Persistência](architecture/persistence.md)
+- [Renderização](architecture/rendering.md)
+- [Resolução de recursos](architecture/asset-resolution.md)
