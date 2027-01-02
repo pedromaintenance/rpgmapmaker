@@ -47,3 +47,6 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 [Especificações estruturais](schemas/README.md)
 
 [Fixtures e procedimento de verificação](fixtures/README.md)
+
+## Percurso de aprendizagem
+[Comece aqui](getting-started/README.md) · [Interface](manual/interface.md) · [Ferramentas](manual/tools.md) · [Atalhos](manual/shortcuts.md)
