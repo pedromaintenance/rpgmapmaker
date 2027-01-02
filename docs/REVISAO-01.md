@@ -6,7 +6,7 @@ Baseline funcional: v0.3.4. Escopo documental; não adicionar funcionalidades.
 | Etapa | Estado | Entregável |
 |---|---|---|
 | D1 | Entregas registradas; revisão aberta | Inventário, AGENTS, glossário, matriz de rastreabilidade |
-| D2 | Pendente | Arquitetura, algoritmos, ADRs |
+| D2 | Entregas registradas; revisão aberta | Arquitetura, algoritmos, ADRs |
 | D3 | Pendente | Schemas e dicionário de propriedades |
 | D4 | Pendente | Manual, tutoriais e exemplos |
 | D5 | Pendente | Integração e protocolos IA |
@@ -26,3 +26,6 @@ Sete referências em docs/architecture produzidas a partir do blob 03cdeabda77a0
 
 ## D2.2 — Algoritmos
 Cinco referências em docs/algorithms: composição D, água, edição, NPCs e charsets. Fórmulas, exemplos e excertos do blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Sem execução de testes. D2.3 ADRs pendente; revisão aberta.
+
+## D2.3 — Decisões arquiteturais
+Dez ADRs retrospectivos e índice em docs/adr. Alternativas e justificativas reconstruídas são propostas editoriais, não atas históricas. D2 tem entregas registradas; aprovação pendente. Próximo: D3.1 inventário de propriedades e schemas estruturais. Nenhum teste funcional executado.
