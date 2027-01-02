@@ -1,5 +1,7 @@
 # RPG Map Maker
 
+**[Documentação consolidada v0.3.4](docs/README.md)** · [Manual](docs/USUARIO.md) · [Integração JSON](docs/INTEROPERABILIDADE.md) · [Editor online](https://pedromaintenance.github.io/rpgmapmaker/)
+
 Editor de mapas 2D por tiles, independente de engine. A primeira versão funciona em um único arquivo estático, sem dependências externas nem envio de imagens a servidores.
 
 ## Como testar
