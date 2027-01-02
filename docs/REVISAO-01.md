@@ -38,3 +38,6 @@ Seis envelopes e definições compartilhadas em docs/schemas. Sete JSONs relidos
 
 ## D3.3 — Validação semântica
 20 invariantes, 25 diagnósticos documentais e protocolo gráfico/operacional. Leitura estática do blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d; sem execução de testes. Banco privado Google Apps somente roadmap. Próximo D3.4 fixtures e verificação dos schemas. Revisão aberta.
+
+## D3.4 — Fixtures
+24 casos sintéticos; 24/24 expectativas estruturais coincidiram com avaliador parcial independente JS. Script Python padrão fornecido, não executado; semântica, roundtrip e imagens pendentes D6. Entregas D3 registradas, sem certificação nem aprovação. Próximo D4.1 manual. Revisão aberta.
