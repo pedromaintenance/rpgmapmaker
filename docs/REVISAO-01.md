@@ -20,3 +20,6 @@ Cada etapa deve registrar evidências, lacunas e pendências. O término de D6 n
 
 ## Registro D1.2
 Glossário, matriz de 24 capacidades e registro de 12 limitações adicionados. Confronto inicial de validate, normalizeLayout, validateEventVisual e movimento com contratos. Testes inspecionados, não executados. Auditoria de propriedades exaustiva fica em D3. Próximo passo D2.1: arquitetura e fluxo de dados. Nenhuma aprovação presumida.
+
+## D2.1 — Arquitetura
+Sete referências em docs/architecture produzidas a partir do blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Estado, histórico, persistência, renderização, modelo e resolução documentados. D2 permanece em andamento: algoritmos e ADRs pendentes. Sem testes executados ou mudanças funcionais.
