@@ -7,8 +7,8 @@ Baseline funcional: v0.3.4. Escopo documental; não adicionar funcionalidades.
 |---|---|---|
 | D1 | Entregas registradas; revisão aberta | Inventário, AGENTS, glossário, matriz de rastreabilidade |
 | D2 | Entregas registradas; revisão aberta | Arquitetura, algoritmos, ADRs |
-| D3 | Em andamento | Schemas e dicionário de propriedades |
-| D4 | Pendente | Manual, tutoriais e exemplos |
+| D3 | Entregas registradas; revisão aberta | Schemas e dicionário de propriedades |
+| D4 | Em andamento | Manual, tutoriais e exemplos |
 | D5 | Pendente | Integração e protocolos IA |
 | D6 | Pendente | Portal e auditoria final |
 
@@ -50,3 +50,6 @@ Quatro guias: tilesets, camadas, autotiles e oficina prática. Base index.html b
 
 ## D4.3 — Eventos e NPCs
 Quatro guias de eventos, charsets, movimento e oficina habitada. Base index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Exercícios e screenshots pendentes de reprodução. Próximo D4.4. Banco privado somente roadmap. Revisão aberta.
+
+## D4.4 — Projetos guiados
+Quatro layouts demo e tutoriais, índice em docs/examples. Verificação estática RLE e BFS cardinal: [{"id":"communal-room","reachable":137,"events":3,"widths":true},{"id":"village","reachable":352,"events":3,"widths":true},{"id":"dungeon","reachable":204,"events":3,"widths":true},{"id":"coast","reachable":254,"events":2,"widths":true}]. Sem ocupação por eventos, sem teste no navegador. Próximo D4.5. Revisão aberta.
