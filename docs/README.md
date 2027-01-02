@@ -20,3 +20,12 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 - [Glossário](GLOSSARIO.md)
 - [Rastreabilidade funcional](RASTREABILIDADE.md)
 - [Limitações e riscos](LIMITACOES.md)
+
+## Referência aprofundada D2.1
+- [Arquitetura e ciclo de vida](architecture/overview.md)
+- [Modelo de dados](architecture/data-model.md)
+- [Estado do editor](architecture/editor-state.md)
+- [Histórico](architecture/history.md)
+- [Persistência](architecture/persistence.md)
+- [Renderização](architecture/rendering.md)
+- [Resolução de recursos](architecture/asset-resolution.md)
