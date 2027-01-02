@@ -44,3 +44,6 @@ Seis envelopes e definições compartilhadas em docs/schemas. Sete JSONs relidos
 
 ## D4.1 — Fundamentos e interface
 Seis documentos em getting-started e manual, baseados no index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Exercício ainda não executado no navegador; screenshots pendentes. Próximo D4.2. Revisão aberta.
+
+## D4.2 — Recursos e terrenos
+Quatro guias: tilesets, camadas, autotiles e oficina prática. Base index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Exercícios e screenshots ainda pendentes de verificação no navegador. Próximo D4.3. Banco privado apenas roadmap. Revisão aberta.
