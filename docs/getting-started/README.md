@@ -7,3 +7,9 @@ Abra [o editor](https://pedromaintenance.github.io/rpgmapmaker/). Não é necess
 5. [Atalhos](../manual/shortcuts.md)
 
 Percurso proposto: primeiro mapa → recursos e terrenos (D4.2) → eventos e NPCs (D4.3) → projetos guiados (D4.4) → backups (D4.5). Os módulos futuros ainda não estão publicados. Banco privado Google Apps somente roadmap.
+
+## Recursos e terrenos
+- [tilesets](../manual/tilesets.md)
+- [layers](../manual/layers.md)
+- [autotiles](../manual/autotiles.md)
+- [resource-workshop](../manual/resource-workshop.md)
