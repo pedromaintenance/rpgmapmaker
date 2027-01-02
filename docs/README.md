@@ -65,3 +65,10 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 
 ## Projetos guiados
 - [Mapas de referência](examples/README.md)
+
+## Preservação do acervo
+- [local-storage](manual/local-storage.md)
+- [import-export](manual/import-export.md)
+- [library-management](manual/library-management.md)
+- [backups](manual/backups.md)
+- [troubleshooting](manual/troubleshooting.md)
