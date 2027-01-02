@@ -7,7 +7,7 @@ Baseline funcional: v0.3.4. Escopo documental; não adicionar funcionalidades.
 |---|---|---|
 | D1 | Entregas registradas; revisão aberta | Inventário, AGENTS, glossário, matriz de rastreabilidade |
 | D2 | Entregas registradas; revisão aberta | Arquitetura, algoritmos, ADRs |
-| D3 | Pendente | Schemas e dicionário de propriedades |
+| D3 | Em andamento | Schemas e dicionário de propriedades |
 | D4 | Pendente | Manual, tutoriais e exemplos |
 | D5 | Pendente | Integração e protocolos IA |
 | D6 | Pendente | Portal e auditoria final |
@@ -29,3 +29,6 @@ Cinco referências em docs/algorithms: composição D, água, edição, NPCs e c
 
 ## D2.3 — Decisões arquiteturais
 Dez ADRs retrospectivos e índice em docs/adr. Alternativas e justificativas reconstruídas são propostas editoriais, não atas históricas. D2 tem entregas registradas; aprovação pendente. Próximo: D3.1 inventário de propriedades e schemas estruturais. Nenhum teste funcional executado.
+
+## D3.1 — Dicionário de dados
+Sete documentos em docs/contracts, seis formatos, propriedades e diferenças de normalização. Fonte: blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Leitura estática, sem testes. Próximo D3.2: schemas. Revisão aberta.
