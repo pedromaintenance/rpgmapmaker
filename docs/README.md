@@ -56,3 +56,9 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 - [layers](manual/layers.md)
 - [autotiles](manual/autotiles.md)
 - [resource-workshop](manual/resource-workshop.md)
+
+## Eventos e personagens
+- [events](manual/events.md)
+- [charsets](manual/charsets.md)
+- [npc-movement](manual/npc-movement.md)
+- [inhabited-workshop](manual/inhabited-workshop.md)
