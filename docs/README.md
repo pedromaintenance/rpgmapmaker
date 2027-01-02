@@ -72,3 +72,6 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 - [library-management](manual/library-management.md)
 - [backups](manual/backups.md)
 - [troubleshooting](manual/troubleshooting.md)
+
+## Integração com jogos
+- [Contrato consumidor e critérios de conformidade](integration/README.md)
