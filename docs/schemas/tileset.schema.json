@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/tileset.schema.json",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "rpg-map-maker-tileset"
+    },
+    "version": {
+      "const": 1
+    },
+    "tileset": {
+      "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/embeddedAtlas"
+    }
+  },
+  "required": [
+    "format",
+    "version",
+    "tileset"
+  ]
+}
