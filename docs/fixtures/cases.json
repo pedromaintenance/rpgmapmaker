@@ -1,0 +1,1448 @@
+{
+  "catalog": [
+    {
+      "id": "fixture-atlas",
+      "name": "Sintético",
+      "source": "fixture:atlas",
+      "columns": 1,
+      "rows": 1,
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "margin": 0,
+      "spacing": 0,
+      "tiles": [
+        {
+          "id": 0,
+          "name": "Piso",
+          "tags": [
+            "floor"
+          ],
+          "collision": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "L01",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": true
+      },
+      "note": "RLE válido com catálogo fixture"
+    },
+    {
+      "id": "L02",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "cells": [
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              }
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": true
+      },
+      "note": "cells"
+    },
+    {
+      "id": "L03",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*3",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S02"
+    },
+    {
+      "id": "L04",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "z*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S03"
+    },
+    {
+      "id": "L05",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*0",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": false,
+        "semantic": false
+      },
+      "note": "RLE inválido"
+    },
+    {
+      "id": "L06",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ],
+            "cells": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": false,
+        "semantic": false
+      },
+      "note": "representação dupla"
+    },
+    {
+      "id": "L07",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 1
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S07"
+    },
+    {
+      "id": "L08",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "missing",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S07"
+    },
+    {
+      "id": "L09",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 129,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": false,
+        "semantic": false
+      },
+      "note": "limite"
+    },
+    {
+      "id": "L10",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "id": "e",
+            "x": 4,
+            "y": 0,
+            "name": "E",
+            "type": "npc"
+          }
+        ]
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S08"
+    },
+    {
+      "id": "L11",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          },
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S05"
+    },
+    {
+      "id": "P01",
+      "schema": "project",
+      "instance": {
+        "format": "rpg-map-maker",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "tilesets": [
+          {
+            "id": "fixture-atlas",
+            "name": "Sintético",
+            "source": "fixture:atlas",
+            "columns": 1,
+            "rows": 1,
+            "tileWidth": 16,
+            "tileHeight": 16,
+            "margin": 0,
+            "spacing": 0,
+            "tiles": [
+              {
+                "id": 0,
+                "name": "Piso",
+                "tags": [
+                  "floor"
+                ],
+                "collision": false
+              }
+            ]
+          }
+        ],
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "visible": true,
+            "cells": [
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              }
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": true
+      },
+      "note": "sem imagem, estrutural e semanticamente válido"
+    },
+    {
+      "id": "P02",
+      "schema": "project",
+      "instance": {
+        "format": "rpg-map-maker",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "tilesets": [
+          {
+            "id": "fixture-atlas",
+            "name": "Sintético",
+            "source": "fixture:atlas",
+            "columns": 1,
+            "rows": 1,
+            "tileWidth": 16,
+            "tileHeight": 16,
+            "margin": 0,
+            "spacing": 0,
+            "tiles": [
+              {
+                "id": 0,
+                "name": "Piso",
+                "tags": [
+                  "floor"
+                ],
+                "collision": false
+              }
+            ]
+          }
+        ],
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "visible": true,
+            "cells": [
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              }
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": false,
+        "semantic": false
+      },
+      "note": "S01 e mínimo 16"
+    },
+    {
+      "id": "P03",
+      "schema": "project",
+      "instance": {
+        "format": "rpg-map-maker",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "tilesets": [
+          {
+            "id": "fixture-atlas",
+            "name": "Sintético",
+            "source": "fixture:atlas",
+            "columns": 1,
+            "rows": 1,
+            "tileWidth": 16,
+            "tileHeight": 16,
+            "margin": 0,
+            "spacing": 0,
+            "tiles": [
+              {
+                "id": 1,
+                "name": "Piso",
+                "tags": [
+                  "floor"
+                ],
+                "collision": false
+              }
+            ]
+          }
+        ],
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "visible": true,
+            "cells": [
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              }
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S06"
+    },
+    {
+      "id": "P04",
+      "schema": "project",
+      "instance": {
+        "format": "rpg-map-maker",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "tilesets": [
+          {
+            "id": "fixture-atlas",
+            "name": "Sintético",
+            "source": "fixture:atlas",
+            "columns": 1,
+            "rows": 1,
+            "tileWidth": 16,
+            "tileHeight": 16,
+            "margin": 0,
+            "spacing": 0,
+            "tiles": [
+              {
+                "id": 0,
+                "name": "Piso",
+                "tags": [
+                  "floor"
+                ],
+                "collision": false
+              }
+            ]
+          },
+          {
+            "id": "fixture-atlas",
+            "name": "Sintético",
+            "source": "fixture:atlas",
+            "columns": 1,
+            "rows": 1,
+            "tileWidth": 16,
+            "tileHeight": 16,
+            "margin": 0,
+            "spacing": 0,
+            "tiles": [
+              {
+                "id": 0,
+                "name": "Piso",
+                "tags": [
+                  "floor"
+                ],
+                "collision": false
+              }
+            ]
+          }
+        ],
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "visible": true,
+            "cells": [
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              }
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S04"
+    },
+    {
+      "id": "P05",
+      "schema": "project",
+      "instance": {
+        "format": "rpg-map-maker",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "tilesets": [
+          {
+            "id": "fixture-atlas",
+            "name": "Sintético",
+            "source": "fixture:atlas",
+            "columns": 1,
+            "rows": 1,
+            "tileWidth": 16,
+            "tileHeight": 16,
+            "margin": 0,
+            "spacing": 0,
+            "tiles": [
+              {
+                "id": 0,
+                "name": "Piso",
+                "tags": [
+                  "floor"
+                ],
+                "collision": false,
+                "animation": {
+                  "frames": [
+                    1
+                  ],
+                  "frameMs": 100
+                }
+              }
+            ]
+          }
+        ],
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "visible": true,
+            "cells": [
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              },
+              {
+                "set": "fixture-atlas",
+                "tile": 0
+              }
+            ]
+          }
+        ],
+        "events": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": false
+      },
+      "note": "S09"
+    },
+    {
+      "id": "E01",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "id": "e",
+            "x": 0,
+            "y": 0,
+            "name": "NPC",
+            "type": "npc",
+            "movement": {
+              "type": "route",
+              "stepMs": 600,
+              "radius": 3,
+              "route": [
+                "right"
+              ],
+              "loop": false,
+              "through": false
+            }
+          }
+        ]
+      },
+      "expected": {
+        "structural": true,
+        "semantic": true
+      },
+      "note": "rota"
+    },
+    {
+      "id": "E02",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "id": "e",
+            "x": 0,
+            "y": 0,
+            "name": "NPC",
+            "type": "npc",
+            "movement": {
+              "type": "route",
+              "stepMs": 600,
+              "radius": 3,
+              "route": [],
+              "loop": false,
+              "through": false
+            }
+          }
+        ]
+      },
+      "expected": {
+        "structural": false,
+        "semantic": false
+      },
+      "note": "rota vazia"
+    },
+    {
+      "id": "E03",
+      "schema": "layout",
+      "instance": {
+        "format": "rpg-map-maker-layout",
+        "version": 1,
+        "name": "Fixture",
+        "width": 4,
+        "height": 4,
+        "tileWidth": 16,
+        "tileHeight": 16,
+        "legend": {
+          "g": {
+            "set": "fixture-atlas",
+            "tile": 0
+          }
+        },
+        "layers": [
+          {
+            "id": "floor",
+            "name": "Piso",
+            "rows": [
+              "g*4",
+              "g*4",
+              "g*4",
+              "g*4"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "id": "e",
+            "x": 0,
+            "y": 0,
+            "name": "NPC",
+            "type": "npc",
+            "movement": {
+              "type": "route",
+              "stepMs": 149,
+              "radius": 3,
+              "route": [
+                "right"
+              ],
+              "loop": false,
+              "through": false
+            }
+          }
+        ]
+      },
+      "expected": {
+        "structural": false,
+        "semantic": false
+      },
+      "note": "intervalo"
+    },
+    {
+      "id": "B01",
+      "schema": "tileset-bank",
+      "instance": {
+        "format": "rpg-map-maker-tileset-bank",
+        "version": 1,
+        "tilesets": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": true
+      },
+      "note": "banco vazio"
+    },
+    {
+      "id": "B02",
+      "schema": "tileset",
+      "instance": {
+        "format": "rpg-map-maker-tileset",
+        "version": 1,
+        "tileset": {
+          "id": "fixture-atlas",
+          "name": "Sintético",
+          "source": "fixture:atlas",
+          "columns": 1,
+          "rows": 1,
+          "tileWidth": 16,
+          "tileHeight": 16,
+          "margin": 0,
+          "spacing": 0,
+          "tiles": [
+            {
+              "id": 0,
+              "name": "Piso",
+              "tags": [
+                "floor"
+              ],
+              "collision": false
+            }
+          ]
+        }
+      },
+      "expected": {
+        "structural": false,
+        "semantic": false
+      },
+      "note": "imagem obrigatória"
+    },
+    {
+      "id": "C01",
+      "schema": "charset-bank",
+      "instance": {
+        "format": "rpg-map-maker-charset-bank",
+        "version": 1,
+        "charsets": []
+      },
+      "expected": {
+        "structural": true,
+        "semantic": true
+      },
+      "note": "banco vazio"
+    },
+    {
+      "id": "C02",
+      "schema": "charset-bank",
+      "instance": {
+        "format": "rpg-map-maker-charset-bank",
+        "version": 1,
+        "charsets": [
+          {
+            "id": "c",
+            "name": "C",
+            "source": "fixture",
+            "profile": "rm2003",
+            "image": "data:image/png;base64,AAAA",
+            "characters": []
+          }
+        ]
+      },
+      "expected": {
+        "structural": false,
+        "semantic": false
+      },
+      "note": "slots ausentes; imagem fictícia inválida"
+    },
+    {
+      "id": "X01",
+      "schema": "context",
+      "instance": {
+        "format": "rpg-map-maker-context",
+        "version": 1,
+        "instructions": "Fixture",
+        "dimensions": {
+          "width": 4,
+          "height": 4,
+          "tileWidth": 16,
+          "tileHeight": 16
+        },
+        "tilesets": [
+          {
+            "id": "fixture-atlas",
+            "name": "Sintético",
+            "source": "fixture:atlas",
+            "columns": 1,
+            "rows": 1,
+            "tileWidth": 16,
+            "tileHeight": 16,
+            "margin": 0,
+            "spacing": 0,
+            "tiles": [
+              {
+                "id": 0,
+                "name": "Piso",
+                "tags": [
+                  "floor"
+                ],
+                "collision": false
+              }
+            ]
+          }
+        ],
+        "charsets": [],
+        "example": {
+          "format": "rpg-map-maker-layout",
+          "version": 1,
+          "name": "Fixture",
+          "width": 4,
+          "height": 4,
+          "tileWidth": 16,
+          "tileHeight": 16,
+          "legend": {
+            "g": {
+              "set": "fixture-atlas",
+              "tile": 0
+            }
+          },
+          "layers": [
+            {
+              "id": "floor",
+              "name": "Piso",
+              "rows": [
+                "g*4",
+                "g*4",
+                "g*4",
+                "g*4"
+              ]
+            }
+          ],
+          "events": []
+        }
+      },
+      "expected": {
+        "structural": true,
+        "semantic": true
+      },
+      "note": "contexto sintético"
+    }
+  ]
+}
