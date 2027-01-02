@@ -13,3 +13,9 @@ Percurso proposto: primeiro mapa → recursos e terrenos (D4.2) → eventos e NP
 - [layers](../manual/layers.md)
 - [autotiles](../manual/autotiles.md)
 - [resource-workshop](../manual/resource-workshop.md)
+
+## Eventos e personagens
+- [events](../manual/events.md)
+- [charsets](../manual/charsets.md)
+- [npc-movement](../manual/npc-movement.md)
+- [inhabited-workshop](../manual/inhabited-workshop.md)
