@@ -35,3 +35,6 @@ Sete documentos em docs/contracts, seis formatos, propriedades e diferenças de 
 
 ## D3.2 — Schemas
 Seis envelopes e definições compartilhadas em docs/schemas. Sete JSONs relidos e 22 referências resolvidas estaticamente. Perfil recomendado, não equivalência integral ao parser. Meta-schema e fixtures pendentes. Próximo D3.3. Revisão aberta.
+
+## D3.3 — Validação semântica
+20 invariantes, 25 diagnósticos documentais e protocolo gráfico/operacional. Leitura estática do blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d; sem execução de testes. Banco privado Google Apps somente roadmap. Próximo D3.4 fixtures e verificação dos schemas. Revisão aberta.
