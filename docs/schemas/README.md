@@ -39,3 +39,5 @@ IDs fornecidos devem ser strings não vazias, embora alguns parsers aceitem vazi
 Não verifica unicidade por ID, largura expandida RLE, comprimento dependente de dimensões, índices iguais à posição (exceto slots charset), referências, geometria, identidade, imagem decodificada, tamanho de arquivo, colisões ou gameplay. D3.3/D3.4 tratarão essas regras e testes. Não conectar estes schemas ao editor antes de aprovação.
 
 Verificação realizada neste ciclo: leitura de volta dos sete JSONs e resolução estática de 22 referências. Meta-schema e validação de instâncias ainda pendentes; o exemplo Python acima é instrução, não resultado de teste.
+
+[Fixtures e procedimento de verificação](../fixtures/README.md)
