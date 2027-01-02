@@ -1,0 +1,98 @@
+{
+  "format": "rpg-map-maker-layout",
+  "version": 1,
+  "name": "Sala Comunal didática",
+  "width": 16,
+  "height": 12,
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "legend": {
+    "t5": {
+      "set": "demo",
+      "tile": 5
+    },
+    "t4": {
+      "set": "demo",
+      "tile": 4
+    },
+    "t11": {
+      "set": "demo",
+      "tile": 11
+    }
+  },
+  "layers": [
+    {
+      "id": "floor",
+      "name": "Piso",
+      "visible": true,
+      "rows": [
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16",
+        "t5*16"
+      ]
+    },
+    {
+      "id": "objects",
+      "name": "Objetos",
+      "visible": true,
+      "rows": [
+        "t4*16",
+        "t4 .*14 t4",
+        "t4 .*14 t4",
+        "t4 .*2 t11*2 .*6 t11*2 .*2 t4",
+        "t4 .*14 t4",
+        "t4 .*14 t4",
+        "t4 .*14 t4",
+        "t4 .*14 t4",
+        "t4 .*14 t4",
+        "t4 .*14 t4",
+        "t4 .*14 t4",
+        "t4*8 . t4*7"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "communal-room-0",
+      "x": 3,
+      "y": 4,
+      "name": "Biblioteca",
+      "type": "interação",
+      "trigger": "action",
+      "data": {
+        "action": "example_0"
+      }
+    },
+    {
+      "id": "communal-room-1",
+      "x": 12,
+      "y": 4,
+      "name": "Missões",
+      "type": "interação",
+      "trigger": "action",
+      "data": {
+        "action": "example_1"
+      }
+    },
+    {
+      "id": "communal-room-2",
+      "x": 8,
+      "y": 11,
+      "name": "Saída",
+      "type": "interação",
+      "trigger": "step",
+      "data": {
+        "action": "example_2"
+      }
+    }
+  ]
+}
