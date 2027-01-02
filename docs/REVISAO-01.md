@@ -59,3 +59,6 @@ Cinco guias de salvamento, formatos, bibliotecas, backup e diagnóstico. Fonte: 
 
 ## D5.1 — Contrato consumidor
 Seis documentos em docs/integration, incluindo 22 casos de aceite propostos. Contrato runtime v0.1 é proposta, formato editor v1 inalterado. Sem implementação ou testes runtime. Próximo D5.2 Avatar Upgrade. Revisão aberta.
+
+## D5.2 — Avatar Upgrade
+Quatro especificações e 18 casos de aceite propostos. Requisitos anteriores da Sala Comunal e D5.1; busca do repositório AvatarUpgrade sem resultados, código consumidor e mapa oficial não inspecionados. Nenhum jogo alterado, nenhum teste runtime. Próximo D5.3 Mestre da Carcaça. Revisão aberta.
