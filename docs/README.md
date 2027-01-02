@@ -13,3 +13,10 @@ Referência da versão funcional congelada. O editor é uma ferramenta de autori
 Editor: https://pedromaintenance.github.io/rpgmapmaker/
 
 A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1). Nenhuma mudança funcional faz parte deste ciclo.
+
+## Revisão documental 01 (aberta)
+- [Controle da revisão](REVISAO-01.md)
+- [Inventário técnico](INVENTARIO.md)
+- [Glossário](GLOSSARIO.md)
+- [Rastreabilidade funcional](RASTREABILIDADE.md)
+- [Limitações e riscos](LIMITACOES.md)
