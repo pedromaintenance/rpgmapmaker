@@ -62,3 +62,6 @@ Seis documentos em docs/integration, incluindo 22 casos de aceite propostos. Con
 
 ## D5.2 — Avatar Upgrade
 Quatro especificações e 18 casos de aceite propostos. Requisitos anteriores da Sala Comunal e D5.1; busca do repositório AvatarUpgrade sem resultados, código consumidor e mapa oficial não inspecionados. Nenhum jogo alterado, nenhum teste runtime. Próximo D5.3 Mestre da Carcaça. Revisão aberta.
+
+## D5.3 — Mestre da Carcaça
+Cinco especificações e 20 casos de aceite propostos. README consumidor retornou 404; código e mapas oficiais não inspecionados. Requisitos anteriores e D5.1 fundamentam proposta. Sem alteração funcional ou testes. Próximo D5.4 geração externa por IA. Revisão aberta.
