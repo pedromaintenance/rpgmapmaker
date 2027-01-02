@@ -1,0 +1,15 @@
+# Documentação RPG Map Maker — v0.3.4
+
+Referência da versão funcional congelada. O editor é uma ferramenta de autoria, não uma engine de jogo.
+
+- [Manual do usuário](USUARIO.md)
+- [Contrato JSON e integração](INTEROPERABILIDADE.md)
+- [Arquitetura e manutenção](ARQUITETURA.md)
+- [Protocolo para IA](IA.md)
+- [Checklist de validação](VALIDACAO.md)
+- [Histórico e README](../README.md)
+- [Roadmap](../ROADMAP.md)
+
+Editor: https://pedromaintenance.github.io/rpgmapmaker/
+
+A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1). Nenhuma mudança funcional faz parte deste ciclo.
