@@ -29,3 +29,10 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 - [Persistência](architecture/persistence.md)
 - [Renderização](architecture/rendering.md)
 - [Resolução de recursos](architecture/asset-resolution.md)
+
+## Algoritmos — D2.2
+- [autotile-rm2003.md](algorithms/autotile-rm2003.md)
+- [water-composition.md](algorithms/water-composition.md)
+- [editing.md](algorithms/editing.md)
+- [npc-movement.md](algorithms/npc-movement.md)
+- [charsets.md](algorithms/charsets.md)
