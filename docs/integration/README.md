@@ -12,3 +12,10 @@ D5.2 Avatar Upgrade e D5.3 Mestre da Carcaça definirão adaptadores específico
 - [avatar-characters](avatar-characters.md)
 - [avatar-actions](avatar-actions.md)
 - [avatar-acceptance](avatar-acceptance.md)
+
+## Mestre da Carcaça
+- [mestre-carcaca](mestre-carcaca.md)
+- [carcaca-world](carcaca-world.md)
+- [carcaca-settlements](carcaca-settlements.md)
+- [carcaca-actions](carcaca-actions.md)
+- [carcaca-acceptance](carcaca-acceptance.md)
