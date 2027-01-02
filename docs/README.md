@@ -62,3 +62,6 @@ A versão da aplicação (0.3.4) é independente da versão dos formatos JSON (1
 - [charsets](manual/charsets.md)
 - [npc-movement](manual/npc-movement.md)
 - [inhabited-workshop](manual/inhabited-workshop.md)
+
+## Projetos guiados
+- [Mapas de referência](examples/README.md)
