@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/context.schema.json",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "rpg-map-maker-context"
+    },
+    "version": {
+      "const": 1
+    },
+    "instructions": {
+      "type": "string"
+    },
+    "dimensions": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 128
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 128
+        },
+        "tileWidth": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        },
+        "tileHeight": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        }
+      },
+      "required": [
+        "width",
+        "height",
+        "tileWidth",
+        "tileHeight"
+      ]
+    },
+    "tilesets": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/atlas"
+          },
+          {
+            "not": {
+              "required": [
+                "image"
+              ]
+            }
+          }
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 100
+    },
+    "charsets": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/common.schema.json#/$defs/charset"
+          },
+          {
+            "not": {
+              "required": [
+                "image"
+              ]
+            }
+          }
+        ]
+      },
+      "minItems": 0
+    },
+    "example": {
+      "$ref": "https://pedromaintenance.github.io/rpgmapmaker/docs/schemas/layout.schema.json"
+    }
+  },
+  "required": [
+    "format",
+    "version",
+    "instructions",
+    "dimensions",
+    "tilesets",
+    "charsets",
+    "example"
+  ]
+}
