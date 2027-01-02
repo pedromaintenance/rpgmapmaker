@@ -16,3 +16,8 @@ Baseline v0.3.4, index.html blob 03cdeabda77a0fcb267b2def92ff7faf46d8861d. Dicio
 Validação estrutural não certifica imagens, conectividade, gameplay ou resolução de charset. Não confundir formatos de navegação auxiliares dos jogos com formatos nativos do editor.
 
 [JSON Schemas e instruções](../schemas/README.md)
+
+## Validação complementar
+- [Invariantes](invariants.md)
+- [Catálogo de erros](errors.md)
+- [Auditoria gráfica e operacional](operational-validation.md)
